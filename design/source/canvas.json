@@ -1,0 +1,416 @@
+{
+"v": 3,
+"createdOnFiles": {
+"v": 1,
+"at": "2026-12-11T17:43:14Z"
+},
+"title": "CAGS website and portal UI",
+"launch": {
+"view": "canvas",
+"page": "site"
+},
+"pages": [
+{
+"id": "site",
+"name": "Website rebuild"
+}
+],
+"boards": {
+"SiteRegister.dc.html": {
+"x": 0,
+"y": 7700,
+"w": 1280,
+"h": 1000,
+"title": "Registration form",
+"is_interactive": true,
+"page": "site",
+"expand": "fill"
+},
+"SiteProfile.dc.html": {
+"x": 0,
+"y": 9250,
+"w": 1280,
+"h": 1100,
+"title": "Hub · Dashboard (QR under the menu)",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminStudent.dc.html": {
+"x": 4080,
+"y": 11000,
+"w": 1280,
+"h": 900,
+"title": "Admin · Student record",
+"page": "site",
+"expand": "fill"
+},
+"SiteLogin.dc.html": {
+"x": 1360,
+"y": 7700,
+"w": 1280,
+"h": 1000,
+"title": "CAGS Hub · Log in",
+"page": "site",
+"expand": "fill"
+},
+"SitePortalCourses.dc.html": {
+"x": 1360,
+"y": 9250,
+"w": 1280,
+"h": 1000,
+"title": "Hub · Courses (all · enrolled · finished)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SitePortalEnroll.dc.html": {
+"x": 2720,
+"y": 9250,
+"w": 1280,
+"h": 1050,
+"title": "Hub · Course details · register & pay",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteEnrolledCourse.dc.html": {
+"x": 4080,
+"y": 9250,
+"w": 1280,
+"h": 1000,
+"title": "Hub · My enrolled course",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminRegistrations.dc.html": {
+"x": 0,
+"y": 11000,
+"w": 1280,
+"h": 850,
+"title": "Admin · Registration requests",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminPayments.dc.html": {
+"x": 1360,
+"y": 11000,
+"w": 1280,
+"h": 1250,
+"title": "Admin · Payments (full details)",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminCourseContent.dc.html": {
+"x": 2720,
+"y": 11000,
+"w": 1280,
+"h": 1000,
+"title": "Admin · Course materials, times & links",
+"page": "site",
+"expand": "fill"
+},
+"SiteCoursePracticals.dc.html": {
+"x": 5440,
+"y": 9250,
+"w": 1280,
+"h": 1350,
+"title": "Hub · Course practical sessions (book slots)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteAdminPracticalSlots.dc.html": {
+"x": 5440,
+"y": 11000,
+"w": 1280,
+"h": 1150,
+"title": "Admin · Practical time slots",
+"page": "site",
+"expand": "fill"
+},
+"SiteGateScanner.dc.html": {
+"x": 6800,
+"y": 11000,
+"w": 390,
+"h": 844,
+"title": "Gate staff · Scan student QR",
+"page": "site",
+"is_interactive": true
+},
+"SiteCourseAssignments.dc.html": {
+"x": 6800,
+"y": 9250,
+"w": 1280,
+"h": 1150,
+"title": "Hub · Course assignments (upload)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteCourseRecordings.dc.html": {
+"x": 8160,
+"y": 9250,
+"w": 1280,
+"h": 1050,
+"title": "Hub · Course recordings (time-limited)",
+"page": "site",
+"expand": "fill"
+},
+"SiteHubPayments.dc.html": {
+"x": 9520,
+"y": 9250,
+"w": 1280,
+"h": 1000,
+"title": "Hub · Payments & installments",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminAssignments.dc.html": {
+"x": 7270,
+"y": 11000,
+"w": 1280,
+"h": 1150,
+"title": "Admin · Assignments",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminRecordings.dc.html": {
+"x": 8630,
+"y": 11000,
+"w": 1280,
+"h": 1000,
+"title": "Admin · Recordings with time limit",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminInstallments.dc.html": {
+"x": 9990,
+"y": 11000,
+"w": 1280,
+"h": 1200,
+"title": "Admin · Installment plans",
+"page": "site",
+"expand": "fill"
+},
+"SiteHubAttendance.dc.html": {
+"x": 10880,
+"y": 9250,
+"w": 1280,
+"h": 1050,
+"title": "Hub · Attendance (filter & sort)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteAdminDashboard.dc.html": {
+"x": 11350,
+"y": 11000,
+"w": 1280,
+"h": 900,
+"title": "Admin · Dashboard",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminAttendance.dc.html": {
+"x": 12710,
+"y": 11000,
+"w": 1280,
+"h": 1000,
+"title": "Admin · Attendance",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminStudents.dc.html": {
+"x": 14070,
+"y": 11000,
+"w": 1280,
+"h": 850,
+"title": "Admin · Students",
+"page": "site",
+"expand": "fill"
+},
+"SiteHubResults.dc.html": {
+"x": 12240,
+"y": 9250,
+"w": 1280,
+"h": 1300,
+"title": "Hub · Results & reports",
+"page": "site",
+"expand": "fill"
+},
+"SiteHubNotifications.dc.html": {
+"x": 13600,
+"y": 9250,
+"w": 1280,
+"h": 1050,
+"title": "Hub · Notifications (bell)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteAdminApprovals.dc.html": {
+"x": 15430,
+"y": 11000,
+"w": 1280,
+"h": 1000,
+"title": "Admin · Approvals (staff requests)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteAdminStaff.dc.html": {
+"x": 16790,
+"y": 11000,
+"w": 1280,
+"h": 1000,
+"title": "Admin · Staff accounts",
+"page": "site",
+"expand": "fill"
+},
+"SiteStaffLogin.dc.html": {
+"x": 0,
+"y": 12600,
+"w": 1280,
+"h": 1000,
+"title": "Staff & admin log in (2-step)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteStaffDashboard.dc.html": {
+"x": 1360,
+"y": 12600,
+"w": 1280,
+"h": 950,
+"title": "Staff · Dashboard",
+"page": "site",
+"expand": "fill"
+},
+"SiteStaffSubmit.dc.html": {
+"x": 2720,
+"y": 12600,
+"w": 1280,
+"h": 900,
+"title": "Staff · Submit for approval",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+},
+"SiteStaffRequests.dc.html": {
+"x": 4080,
+"y": 12600,
+"w": 1280,
+"h": 750,
+"title": "Staff · My requests",
+"page": "site",
+"expand": "fill"
+},
+"SiteHome2.dc.html": {
+"x": 0,
+"y": 0,
+"w": 1280,
+"h": 7300,
+"title": "Home · single page (cags.lk style)",
+"page": "site",
+"expand": "fill"
+},
+"SiteHubAccount.dc.html": {
+"x": 14960,
+"y": 9250,
+"w": 1280,
+"h": 1100,
+"title": "Hub · My account (from profile picture)",
+"page": "site",
+"expand": "fill"
+},
+"SiteAdminAttendanceReport.dc.html": {
+"x": 18150,
+"y": 11000,
+"w": 1280,
+"h": 1150,
+"title": "Admin · Attendance report (sort by course / batch)",
+"page": "site",
+"expand": "fill",
+"is_interactive": true
+}
+},
+"order": [
+"SiteHome2.dc.html",
+"SiteRegister.dc.html",
+"SiteLogin.dc.html",
+"SiteProfile.dc.html",
+"SitePortalCourses.dc.html",
+"SitePortalEnroll.dc.html",
+"SiteEnrolledCourse.dc.html",
+"SiteCoursePracticals.dc.html",
+"SiteCourseAssignments.dc.html",
+"SiteCourseRecordings.dc.html",
+"SiteHubPayments.dc.html",
+"SiteHubAttendance.dc.html",
+"SiteHubResults.dc.html",
+"SiteHubNotifications.dc.html",
+"SiteHubAccount.dc.html",
+"SiteAdminRegistrations.dc.html",
+"SiteAdminPayments.dc.html",
+"SiteAdminCourseContent.dc.html",
+"SiteAdminPracticalSlots.dc.html",
+"SiteAdminStudent.dc.html",
+"SiteGateScanner.dc.html",
+"SiteAdminAssignments.dc.html",
+"SiteAdminRecordings.dc.html",
+"SiteAdminInstallments.dc.html",
+"SiteAdminDashboard.dc.html",
+"SiteAdminAttendance.dc.html",
+"SiteAdminAttendanceReport.dc.html",
+"SiteAdminStudents.dc.html",
+"SiteAdminApprovals.dc.html",
+"SiteAdminStaff.dc.html",
+"SiteStaffLogin.dc.html",
+"SiteStaffDashboard.dc.html",
+"SiteStaffSubmit.dc.html",
+"SiteStaffRequests.dc.html"
+],
+"notes": {
+"s1": {
+"x": 0,
+"y": -300,
+"text": "Public website",
+"kind": "title1",
+"maxW": 5360,
+"page": "site"
+},
+"s2": {
+"x": 0,
+"y": 7400,
+"text": "Join & sign in",
+"kind": "title1",
+"maxW": 2640,
+"page": "site"
+},
+"s3": {
+"x": 0,
+"y": 8950,
+"text": "Student portal · CAGS Hub",
+"kind": "title1",
+"maxW": 16240,
+"page": "site"
+},
+"s4": {
+"x": 0,
+"y": 10700,
+"text": "Admin panel",
+"kind": "title1",
+"maxW": 19430,
+"page": "site"
+},
+"s5": {
+"x": 0,
+"y": 12320,
+"text": "Staff panel",
+"kind": "title1",
+"maxW": 5360,
+"page": "site"
+}
+},
+"designSystems": []
+}

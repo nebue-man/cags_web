@@ -1,0 +1,29 @@
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px">
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Practicals attended</div><div style="font-size: 26px; font-weight: 700; color: #1523A2">7 <span style="font-size: 15px; color: #555874; font-weight: 500">/ 12</span></div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Booked</div><div style="font-size: 26px; font-weight: 700">{{ bookedCount }}</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Still to book</div><div style="font-size: 26px; font-weight: 700; color: #8A5A00">{{ leftCount }}</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Finish before</div><div style="font-size: 20px; font-weight: 700; margin-top: 4px">31 Jan 2027</div><div style="font-size: 12px; color: #555874">49 days left</div></div>
+</div>
+<div style="background: #FBF3DC; border-radius: 16px; padding: 14px 18px; font-size: 14px; line-height: 1.6; color: #5A4511">Book <b>one slot per topic</b>, up to <b>3 sessions a day</b>. Each session is 2 hours. Finish all 12 before the course ends — sessions after the end date are paid.</div>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 4px">
+<h2 style="margin: 0 0 10px; font-size: 18px">Practical timeline</h2>
+<div style="display: flex; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid #ECECF6"><span style="width: 36px; height: 36px; flex-shrink: 0; border-radius: 99px; background: #1523A2; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><div style="flex: 1"><div style="font-size: 15px; font-weight: 700">Topics 1 – 7</div><div style="font-size: 13px; color: #555874">Attended between 2 and 11 Dec</div></div><span style="font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #DDF3E8; color: #146C43">Attended</span></div>
+<div style="display: flex; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid #ECECF6"><span style="width: 36px; height: 36px; flex-shrink: 0; box-sizing: border-box; border-radius: 99px; border: 2px dashed #1523A2; color: #1523A2; font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: center">8</span><div style="flex: 1"><div style="font-size: 15px; font-weight: 700">Topic 8</div><div style="font-size: 13px; color: #555874">Mon 14 Dec · 9:00 – 11:00 AM · Lab 1 · show your QR at the lab</div></div><span style="font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #E6E7F8; color: #1523A2">Booked</span></div>
+<sc-for list="{{ topics }}" as="t" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid #ECECF6">
+<span style="{{ t.dot }}">{{ t.n }}</span>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap"><div style="font-size: 15px; font-weight: 700">Topic {{ t.n }}</div><span style="{{ t.badgeStyle }}">{{ t.badge }}</span></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{ t.slots }}" as="s" hint-placeholder-count="3">
+<button type="button" onClick="{{ s.pick }}" style="{{ s.style }}"><span style="font-size: 14px; font-weight: 700">{{ s.when }}</span><span style="font-size: 12px">{{ s.sub }}</span></button>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-for>
+</section>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: #FFFFFF; border-radius: 16px; padding: 16px 20px">
+<span style="font-size: 14px">{{ summary }}</span>
+<button type="button" onClick="{{ confirm }}" style="{{ confirmStyle }}">{{ confirmLabel }}</button>
+</div>

@@ -1,0 +1,3 @@
+# Recordings are streamed only, never downloadable
+
+The academy does not want class recordings kept for later viewing or passed around, so a Recording can never be downloaded. There is deliberately **no** "allow download" setting. Recordings are hosted on a video streaming service (Bunny Stream preferred, Cloudflare Stream the alternative). Playback uses signed URLs that expire quickly and are issued only to a logged-in Student with an *Active*, non-Locked Enrollment in the Batch, and only within the viewing period. The player shows the Student's ID as a watermark so a leaked screen recording can be traced. We chose this deterrent level over DRM (Widevine/FairPlay) for its cost and simplicity. Screen recording is still possible, and the watermark is the answer to that.

@@ -1,0 +1,47 @@
+<div style="font-size: 14px; color: #555874"><a href="SitePortalCourses.dc.html">Courses</a> / Geuda Heat Treatment</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<section style="background: #17193A; color: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h1 class="serif" style="margin: 0; font-size: 44px; line-height: 1">Geuda Heat Treatment</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CAE3">An immersive, hands-on programme in traditional Geuda heat treatment methods.</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 99px; background: #262950">6 days</span><span style="font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 99px; background: #262950">9.00 AM – 4.00 PM</span><span style="font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 99px; background: #262950">Physical · Malabe</span></div>
+</section>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px">What's included</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.9; color: #3B3E5E"><li>Class timetable and lecture times in your Hub</li><li>Study materials to download</li><li>Online class links for any virtual sessions</li><li>Attendance tracking and a CAGS certificate on completion</li></ul>
+</section>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 17px">How enrollment works</h2>
+<div style="font-size: 14px; line-height: 1.7; color: #3B3E5E">1. Choose a batch and pay here. 2. The office checks your payment. 3. You're enrolled — the course moves to <b>Enrolled</b> and you get an email.</div>
+</section>
+</div>
+<aside style="flex: 1 1 300px; background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 20px 50px rgba(23,25,58,0.08)">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<div><div style="font-size: 13px; color: #555874">Course fee</div><div style="font-size: 28px; font-weight: 700">LKR [Fee]</div><div style="font-size: 13px; color: #555874">or pay in installments</div></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Batch<select style="height: 46px; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 14px; background: #FFFFFF"><option>Batch [no] · starts [date]</option><option>Batch [no] · starts [date]</option></select></label>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; font-weight: 600">Payment plan</div>
+<sc-for list="{{ plans }}" as="m" hint-placeholder-count="2">
+<button type="button" onClick="{{ m.pick }}" style="{{ m.style }}"><span style="{{ m.dot }}"></span><span style="display: flex; flex-direction: column; text-align: left"><span style="font-size: 14px; font-weight: 600">{{ m.label }}</span><span style="font-size: 12px; color: #555874">{{ m.note }}</span></span></button>
+</sc-for>
+</div>
+<sc-if value="{{ isInst }}" hint-placeholder-val="{{ false }}">
+<div style="background: #F2F1FB; border-radius: 14px; padding: 12px 14px; font-size: 13px; line-height: 1.8; color: #3B3E5E"><b>Today:</b> advance 40% · LKR [amount]<br>Installment 1 · 20% · due [date]<br>Installment 2 · 20% · due [date]<br>Installment 3 · 20% · due [date]</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; font-weight: 600">Payment method</div>
+<sc-for list="{{ methods }}" as="m" hint-placeholder-count="3">
+<button type="button" onClick="{{ m.pick }}" style="{{ m.style }}"><span style="{{ m.dot }}"></span><span style="display: flex; flex-direction: column; text-align: left"><span style="font-size: 14px; font-weight: 600">{{ m.label }}</span><span style="font-size: 12px; color: #555874">{{ m.note }}</span></span></button>
+</sc-for>
+</div>
+<sc-if value="{{ isSlip }}" hint-placeholder-val="{{ false }}">
+<div style="border: 1.5px dashed #B8B9D6; border-radius: 14px; padding: 16px; text-align: center; font-size: 13px; color: #555874">Bank: [Bank name] · Acc: [Account no.]<br><button type="button" style="margin-top: 10px; height: 40px; padding: 0 16px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 13px; font-weight: 600; cursor: pointer">Upload payment slip</button></div>
+</sc-if>
+<button type="button" onClick="{{ send }}" style="height: 52px; border: none; border-radius: 99px; background: #1523A2; color: #FFFFFF; font-size: 16px; font-weight: 700; cursor: pointer">{{ cta }}</button>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div style="width: 56px; height: 56px; border-radius: 99px; background: #FBF3DC; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9A7A22" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div>
+<h2 class="serif" style="margin: 0; font-size: 32px">Registration submitted</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3B3E5E">The office is checking your payment. Once confirmed, Geuda Heat Treatment moves to <b>Enrolled</b> and you'll get an email.</p>
+<a href="SitePortalCourses.dc.html" style="height: 46px; border-radius: 99px; border: 1px solid #D5D5EA; color: #17193A; font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: center; text-decoration: none">Back to courses</a>
+</sc-if>
+</aside>
+</div>

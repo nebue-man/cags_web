@@ -1,0 +1,926 @@
+{
+ "e1": {
+  "size": "title",
+  "text": "CAGS system flowchart \u2014 from first visit to certificate",
+  "type": "text",
+  "x": 0,
+  "y": -150
+ },
+ "e100": {
+  "from": "e76",
+  "fromSide": "right",
+  "to": "e77",
+  "toSide": "left",
+  "type": "arrow"
+ },
+ "e101": {
+  "from": "e77",
+  "fromSide": "bottom",
+  "label": "paid",
+  "to": "e78",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e102": {
+  "from": "e78",
+  "fromSide": "left",
+  "to": "e79",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e103": {
+  "from": "e79",
+  "fromSide": "left",
+  "to": "e80",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e104": {
+  "from": "e80",
+  "fromSide": "bottom",
+  "to": "e81",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e105": {
+  "dash": true,
+  "from": "e82",
+  "fromSide": "left",
+  "label": "shows in course",
+  "to": "e81",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e106": {
+  "from": "e81",
+  "fromSide": "bottom",
+  "to": "e83",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e107": {
+  "from": "e83",
+  "fromSide": "right",
+  "to": "e84",
+  "toSide": "left",
+  "type": "arrow"
+ },
+ "e108": {
+  "from": "e84",
+  "fromSide": "bottom",
+  "to": "e130",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e109": {
+  "from": "e85",
+  "fromSide": "left",
+  "to": "e86",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e110": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Click **CAGS Hub**\n(top-right of nav bar)",
+  "type": "shape",
+  "w": 240,
+  "x": 30,
+  "y": 340
+ },
+ "e111": {
+  "from": "e110",
+  "fromSide": "bottom",
+  "to": "e66",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e130": {
+  "color": "gray",
+  "h": 96,
+  "kind": "rounded",
+  "size": "small",
+  "text": "Create practical time slots: 2\u20133 slots per topic \u00b7 seats per slot (e.g. Mon 70 \u00b7 Tue 30) \u00b7 course end date",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 2210
+ },
+ "e131": {
+  "color": "gray",
+  "h": 84,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Slots appear on the course timeline for enrolled students",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 2216
+ },
+ "e132": {
+  "color": "blue",
+  "h": 96,
+  "kind": "rounded",
+  "size": "small",
+  "text": "**New \u00b7** On the course timeline, book a slot for each practical topic (1\u20133 a day)",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 2350
+ },
+ "e133": {
+  "color": "yellow",
+  "h": 130,
+  "kind": "diamond",
+  "size": "small",
+  "text": "Seat free? Topic not booked yet? Before course end?",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 2500
+ },
+ "e134": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Booking confirmed \u00b7 seat held \u00b7 SMS reminder",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 2780
+ },
+ "e135": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "small",
+  "text": "Attend practical (2 h)\n\u00b7 show my QR at the gate",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 2920
+ },
+ "e136": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "small",
+  "text": "Gate staff scan QR \u2192 practical attendance updates on both sides",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 2920
+ },
+ "e137": {
+  "color": "yellow",
+  "h": 96,
+  "kind": "diamond",
+  "size": "body",
+  "text": "All practicals done?",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 3050
+ },
+ "e138": {
+  "size": "small",
+  "text": "Course end near and practicals left: student and office get a reminder. After the end date, extra sessions are paid.",
+  "type": "text",
+  "wrap": 240,
+  "x": 1280,
+  "y": 3150
+ },
+ "e139": {
+  "h": 1110,
+  "text": "Inside the course \u00b7 practical sessions (courses with practicals only \u2014 others go straight to finished)",
+  "type": "container",
+  "w": 1582,
+  "x": -16,
+  "y": 2172
+ },
+ "e140": {
+  "from": "e130",
+  "fromSide": "left",
+  "label": "slots",
+  "to": "e131",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e141": {
+  "from": "e131",
+  "fromSide": "left",
+  "to": "e132",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e142": {
+  "from": "e132",
+  "fromSide": "right",
+  "to": "e133",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e143": {
+  "from": "e133",
+  "fromSide": "left",
+  "label": "No \u00b7 pick another",
+  "to": "e132",
+  "toSide": "bottom",
+  "type": "arrow"
+ },
+ "e144": {
+  "from": "e133",
+  "fromSide": "bottom",
+  "label": "Yes",
+  "to": "e134",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e145": {
+  "from": "e134",
+  "fromSide": "left",
+  "to": "e135",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e146": {
+  "from": "e135",
+  "fromSide": "right",
+  "to": "e136",
+  "toSide": "left",
+  "type": "arrow"
+ },
+ "e147": {
+  "from": "e136",
+  "fromSide": "bottom",
+  "to": "e137",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e148": {
+  "from": "e137",
+  "fromSide": "left",
+  "label": "No \u00b7 book next",
+  "to": "e132",
+  "toSide": "left",
+  "type": "arrow"
+ },
+ "e149": {
+  "from": "e137",
+  "fromSide": "bottom",
+  "label": "Yes",
+  "to": "e85",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e150": {
+  "h": 868,
+  "text": "Access levels (PAM) \u00b7 Admin \u00b7 Staff \u00b7 Student",
+  "type": "container",
+  "w": 1128,
+  "x": 1676,
+  "y": 0
+ },
+ "e151": {
+  "cols": {
+   "c1": {
+    "at": 1,
+    "w": 160
+   },
+   "c2": {
+    "at": 2,
+    "w": 330
+   },
+   "c3": {
+    "at": 3,
+    "w": 110
+   },
+   "c4": {
+    "at": 4,
+    "w": 250
+   },
+   "c5": {
+    "at": 5,
+    "w": 230
+   }
+  },
+  "fills": {
+   "r10": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r11": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r12": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r13": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r14": {
+    "c3": "green",
+    "c4": "green"
+   },
+   "r15": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r16": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r17": {
+    "c3": "green",
+    "c4": "green"
+   },
+   "r18": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r19": {
+    "c3": "green",
+    "c4": "green"
+   },
+   "r2": {
+    "c3": "green"
+   },
+   "r3": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r4": {
+    "c3": "green"
+   },
+   "r5": {
+    "c3": "green",
+    "c4": "green"
+   },
+   "r6": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r7": {
+    "c3": "green",
+    "c4": "yellow"
+   },
+   "r8": {
+    "c3": "green"
+   },
+   "r9": {
+    "c3": "green",
+    "c4": "yellow"
+   }
+  },
+  "rows": {
+   "r1": {
+    "at": 1,
+    "c1": "Area",
+    "c2": "Action",
+    "c3": "Admin",
+    "c4": "Staff",
+    "c5": "Student"
+   },
+   "r10": {
+    "at": 10,
+    "c1": "",
+    "c2": "Upload study materials",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "Download"
+   },
+   "r11": {
+    "at": 11,
+    "c1": "",
+    "c2": "Upload recordings & set time limit",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "Watch until removed"
+   },
+   "r12": {
+    "at": 12,
+    "c1": "",
+    "c2": "Open assignments",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "Submit own files"
+   },
+   "r13": {
+    "at": 13,
+    "c1": "Practicals",
+    "c2": "Create time slots & seat limits",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "Book own slots"
+   },
+   "r14": {
+    "at": 14,
+    "c1": "Attendance",
+    "c2": "Scan student QR at the gate",
+    "c3": "Full",
+    "c4": "Allowed",
+    "c5": "Show own QR"
+   },
+   "r15": {
+    "at": 15,
+    "c1": "",
+    "c2": "Change attendance by hand",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "View own"
+   },
+   "r16": {
+    "at": 16,
+    "c1": "Results",
+    "c2": "Grade assignments & enter marks",
+    "c3": "Full",
+    "c4": "Needs admin approval to publish",
+    "c5": "View own results & reports"
+   },
+   "r17": {
+    "at": 17,
+    "c1": "Records",
+    "c2": "View student records",
+    "c3": "Full",
+    "c4": "Allowed (view)",
+    "c5": "Own profile only"
+   },
+   "r18": {
+    "at": 18,
+    "c1": "",
+    "c2": "Edit or delete any record",
+    "c3": "Full",
+    "c4": "Request only \u2014 admin confirms",
+    "c5": "Edit own contact details"
+   },
+   "r19": {
+    "at": 19,
+    "c1": "",
+    "c2": "Activity log of every change",
+    "c3": "Full",
+    "c4": "Own actions",
+    "c5": "\u2014"
+   },
+   "r2": {
+    "at": 2,
+    "c1": "Accounts",
+    "c2": "Create, edit and delete staff accounts",
+    "c3": "Full",
+    "c4": "\u2014",
+    "c5": "\u2014"
+   },
+   "r3": {
+    "at": 3,
+    "c1": "",
+    "c2": "Reset a student's QR or password",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "\u2014"
+   },
+   "r4": {
+    "at": 4,
+    "c1": "",
+    "c2": "Approve staff requests (approval queue)",
+    "c3": "Full",
+    "c4": "\u2014",
+    "c5": "\u2014"
+   },
+   "r5": {
+    "at": 5,
+    "c1": "Registrations",
+    "c2": "Review registration forms",
+    "c3": "Full",
+    "c4": "Allowed (view)",
+    "c5": "Submit own form"
+   },
+   "r6": {
+    "at": 6,
+    "c1": "",
+    "c2": "Create student profile & email credentials",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "\u2014"
+   },
+   "r7": {
+    "at": 7,
+    "c1": "Payments",
+    "c2": "Check payments & enroll students",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "Pay own fees"
+   },
+   "r8": {
+    "at": 8,
+    "c1": "",
+    "c2": "Set course prices & installment plans",
+    "c3": "Full",
+    "c4": "\u2014",
+    "c5": "\u2014"
+   },
+   "r9": {
+    "at": 9,
+    "c1": "Course content",
+    "c2": "Lecture times & online class links",
+    "c3": "Full",
+    "c4": "Needs admin approval",
+    "c5": "View own courses"
+   }
+  },
+  "size": "small",
+  "type": "table",
+  "x": 1700,
+  "y": 24
+ },
+ "e152": {
+  "size": "small",
+  "text": "**Green** = can do it directly \u00b7 **Yellow** = staff can prepare it, but it waits in the admin's approval queue and nothing goes live, changes or is deleted until the admin confirms. Only the admin creates or deletes staff accounts. Students only see and act on their own data.",
+  "type": "text",
+  "wrap": 1080,
+  "x": 1700,
+  "y": 888
+ },
+ "e3": {
+  "h": 3460,
+  "text": "Visitor \u00b7 website",
+  "type": "container",
+  "w": 300,
+  "x": 0,
+  "y": 0
+ },
+ "e4": {
+  "h": 3460,
+  "text": "Student \u00b7 CAGS portal",
+  "type": "container",
+  "w": 560,
+  "x": 330,
+  "y": 0
+ },
+ "e5": {
+  "h": 3460,
+  "text": "System \u00b7 automatic",
+  "type": "container",
+  "w": 300,
+  "x": 920,
+  "y": 0
+ },
+ "e6": {
+  "h": 3460,
+  "text": "Admin \u00b7 office staff",
+  "type": "container",
+  "w": 300,
+  "x": 1250,
+  "y": 0
+ },
+ "e64": {
+  "color": "gray",
+  "h": 72,
+  "kind": "pill",
+  "size": "body",
+  "text": "Visit cagsnet.com",
+  "type": "shape",
+  "w": 240,
+  "x": 30,
+  "y": 60
+ },
+ "e65": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Nav bar pages:\nAbout \u00b7 Courses \u00b7 Facilities \u00b7 Contact",
+  "type": "shape",
+  "w": 240,
+  "x": 30,
+  "y": 200
+ },
+ "e66": {
+  "color": "yellow",
+  "h": 96,
+  "kind": "diamond",
+  "size": "body",
+  "text": "Has a CAGS account?",
+  "type": "shape",
+  "w": 240,
+  "x": 30,
+  "y": 480
+ },
+ "e67": {
+  "color": "blue",
+  "h": 84,
+  "kind": "rounded",
+  "size": "body",
+  "text": "**New \u00b7** Submit registration form\n(name, NIC, mobile, email)",
+  "type": "shape",
+  "w": 240,
+  "x": 30,
+  "y": 600
+ },
+ "e68": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Review registration form",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 606
+ },
+ "e69": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Create student profile",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 746
+ },
+ "e70": {
+  "color": "blue",
+  "h": 84,
+  "kind": "rounded",
+  "size": "body",
+  "text": "**New \u00b7** Generate student ID + password \u00b7 email them",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 740
+ },
+ "e71": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Receive email with\nstudent ID + password",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 746
+ },
+ "e72": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Log in to CAGS portal",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 886
+ },
+ "e73": {
+  "color": "gray",
+  "h": 84,
+  "kind": "rounded",
+  "size": "small",
+  "text": "My profile: details \u00b7 attendance \u00b7 payments \u00b7 **download my unique QR**",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 1026
+ },
+ "e74": {
+  "color": "blue",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "**New \u00b7** Courses: all \u00b7 enrolled \u00b7 finished",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 1180
+ },
+ "e75": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Select a course \u2192\nview course details",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 1320
+ },
+ "e76": {
+  "color": "blue",
+  "h": 72,
+  "kind": "rounded",
+  "size": "small",
+  "text": "**New \u00b7** Register for the course & pay in the portal",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 1460
+ },
+ "e77": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "small",
+  "text": "Check payment is completed\n(if not: remind student)",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 1460
+ },
+ "e78": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Enroll student in the course",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 1600
+ },
+ "e79": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Course moves to Enrolled \u00b7 confirmation email",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 1600
+ },
+ "e80": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Open my enrolled course",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 1740
+ },
+ "e81": {
+  "color": "blue",
+  "h": 84,
+  "kind": "rounded",
+  "size": "body",
+  "text": "**New \u00b7** Class times \u00b7 study materials \u00b7 online class link",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 1880
+ },
+ "e82": {
+  "color": "gray",
+  "h": 84,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Share study materials, lecture times & virtual class links",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 1880
+ },
+ "e83": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "small",
+  "text": "Attend classes\n(show my QR at the gate)",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 2040
+ },
+ "e84": {
+  "color": "gray",
+  "h": 72,
+  "kind": "rounded",
+  "size": "small",
+  "text": "Gate staff scan student QR \u2192 attendance saved to student & admin records",
+  "type": "shape",
+  "w": 240,
+  "x": 1280,
+  "y": 2040
+ },
+ "e85": {
+  "color": "gray",
+  "h": 84,
+  "kind": "rounded",
+  "size": "body",
+  "text": "Course finished \u00b7 completion message to student & office \u00b7 certificate",
+  "type": "shape",
+  "w": 240,
+  "x": 950,
+  "y": 3330
+ },
+ "e86": {
+  "color": "gray",
+  "h": 72,
+  "kind": "pill",
+  "size": "body",
+  "text": "Course in Finished \u00b7 download certificate",
+  "type": "shape",
+  "w": 240,
+  "x": 490,
+  "y": 3336
+ },
+ "e87": {
+  "from": "e64",
+  "fromSide": "bottom",
+  "to": "e65",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e88": {
+  "from": "e65",
+  "fromSide": "bottom",
+  "to": "e110",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e89": {
+  "from": "e66",
+  "fromSide": "bottom",
+  "label": "No",
+  "to": "e67",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e90": {
+  "from": "e66",
+  "fromSide": "right",
+  "label": "Yes",
+  "to": "e72",
+  "toSide": "left",
+  "type": "arrow"
+ },
+ "e91": {
+  "from": "e67",
+  "fromSide": "right",
+  "to": "e68",
+  "toSide": "left",
+  "type": "arrow"
+ },
+ "e92": {
+  "from": "e68",
+  "fromSide": "bottom",
+  "to": "e69",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e93": {
+  "from": "e69",
+  "fromSide": "left",
+  "to": "e70",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e94": {
+  "from": "e70",
+  "fromSide": "left",
+  "to": "e71",
+  "toSide": "right",
+  "type": "arrow"
+ },
+ "e95": {
+  "from": "e71",
+  "fromSide": "bottom",
+  "to": "e72",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e96": {
+  "from": "e72",
+  "fromSide": "bottom",
+  "to": "e73",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e97": {
+  "from": "e73",
+  "fromSide": "bottom",
+  "to": "e74",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e98": {
+  "from": "e74",
+  "fromSide": "bottom",
+  "to": "e75",
+  "toSide": "top",
+  "type": "arrow"
+ },
+ "e99": {
+  "from": "e75",
+  "fromSide": "bottom",
+  "to": "e76",
+  "toSide": "top",
+  "type": "arrow"
+ }
+}

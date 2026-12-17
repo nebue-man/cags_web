@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Attendance</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+summary::-webkit-details-marker{display:none}
+input,select,button,textarea{font-family:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #ECECF6;padding:12px 16px;text-align:left;vertical-align:middle}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+.tp th,.tp td{padding:10px 8px}.tp th:first-child,.tp td:first-child{padding-left:16px}
+</style>
+</helmet>
+<div style="min-height: 1000px; background: #F2F1FB; color: #17193A; display: flex; flex-wrap: wrap">
+<nav style="flex: 1 1 232px; box-sizing: border-box; background: #17193A; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px 22px; color: #FFFFFF"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><div><div style="font-weight: 700">CAGS</div><div style="font-size: 12px; color: #C9CAE3">Admin panel</div></div></div>
+<a href="SiteAdminDashboard.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Dashboard</a>
+<a href="SiteAdminApprovals.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Approvals<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">6</span></a>
+<a href="SiteAdminRegistrations.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Registrations<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">12</span></a>
+<a href="SiteAdminPayments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Payments<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">5</span></a>
+<a href="SiteAdminStudents.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Students</a>
+<a href="SiteAdminCourseContent.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Courses &amp; content</a>
+<a href="SiteAdminPracticalSlots.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Practical slots</a>
+<a href="SiteAdminAssignments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Assignments</a>
+<a href="SiteAdminRecordings.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Recordings</a>
+<a href="SiteAdminInstallments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Installment plans</a>
+<a href="SiteAdminStaff.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Staff accounts</a>
+<a href="SiteAdminAttendance.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 700; color: #17193A; background: #EED28D;">Attendance</a>
+<a href="SiteGateScanner.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">QR gate scanner</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap"><div><h1 class="serif" style="margin: 0; font-size: 40px">Attendance</h1><div style="font-size: 14px; color: #555874; margin-top: 4px">Check-ins from the QR gate appear here live. Mark anyone else by hand.</div></div>
+<label style="display: flex"><span style="position: absolute; left: -9999px">Session</span><select style="height: 44px; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 14px; background: #FFFFFF; min-width: 340px"><option>Mon 14 Dec · Trading Gemmology · Practical Topic 8 · 9:00 – 11:00 · Lab 1</option><option>Mon 14 Dec · CAD Jewellery · Class 3 · 9:00 – 4:00</option></select></label></div>
+<nav aria-label="Attendance views" style="display: flex; gap: 8px; flex-wrap: wrap"><a href="SiteAdminAttendance.dc.html" style="height: 44px; padding: 0 18px; border-radius: 99px; background: #17193A; color: #FFFFFF; font-size: 14px; font-weight: 600; display: flex; align-items: center; text-decoration: none">Mark attendance</a><a href="SiteAdminAttendanceReport.dc.html" style="height: 44px; padding: 0 18px; border-radius: 99px; background: #FFFFFF; border: 1px solid #D5D5EA; color: #17193A; font-size: 14px; font-weight: 600; display: flex; align-items: center; text-decoration: none">Attendance report</a></nav>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px">
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Booked</div><div style="font-size: 26px; font-weight: 700">70</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Present</div><div style="font-size: 26px; font-weight: 700; color: #146C43">53</div><div style="font-size: 12px; color: #555874">51 by QR · 2 by hand</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Absent</div><div style="font-size: 26px; font-weight: 700; color: #991B1B">3</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Not checked in yet</div><div style="font-size: 26px; font-weight: 700; color: #8A5A00">14</div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="SiteGateScanner.dc.html" style="height: 48px; padding: 0 20px; border-radius: 99px; background: #17193A; color: #FFFFFF; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 8px; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="2" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3M7 12h10"></path></svg>Open QR gate scanner</a>
+<label style="flex: 1 1 260px; display: flex"><span style="position: absolute; left: -9999px">Find student</span><input type="search" placeholder="Find by student ID, NIC or name" style="width: 100%; height: 48px; box-sizing: border-box; border-radius: 99px; border: 1px solid #D5D5EA; padding: 0 18px; font-size: 14px; background: #FFFFFF"></label>
+<button type="button" style="height: 48px; padding: 0 18px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Mark the rest absent</button>
+</div>
+<section style="background: #FFFFFF; border-radius: 22px; overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 720px; font-size: 14px">
+<thead><tr><th scope="col" style="width: 14%; font-size: 12px; font-weight: 600; color: #555874">Student ID</th><th scope="col" style="width: 24%; font-size: 12px; font-weight: 600; color: #555874">Name</th><th scope="col" style="width: 22%; font-size: 12px; font-weight: 600; color: #555874">Check-in</th><th scope="col" style="width: 14%; font-size: 12px; font-weight: 600; color: #555874">Progress</th><th scope="col" style="width: 26%; font-size: 12px; font-weight: 600; color: #555874; text-align: right">Attendance</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 700">CAGS-0142</th><td>Kavindi Fernando</td><td><span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; background: #E6E7F8; color: #1523A2">QR · 9:02 AM</span></td><td>8 / 12</td><td style="text-align: right"><span style="display: inline-flex; gap: 6px"><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: none; font-size: 13px; font-weight: 700; cursor: pointer; background: #1F7A4D; color: #FFFFFF">Present</button><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Absent</button></span></td></tr>
+<tr><th scope="row" style="font-weight: 700">CAGS-0761</th><td>Ruwan Jayasinghe</td><td><span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; background: #E6E7F8; color: #1523A2">QR · 8:57 AM</span></td><td><span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; background: #DDF3E8; color: #146C43">12 / 12 · done</span></td><td style="text-align: right"><span style="display: inline-flex; gap: 6px"><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: none; font-size: 13px; font-weight: 700; cursor: pointer; background: #1F7A4D; color: #FFFFFF">Present</button><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Absent</button></span></td></tr>
+<tr><th scope="row" style="font-weight: 700">CAGS-1530</th><td>Chathura Dissanayake</td><td><span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; background: #F2F1FB; color: #3B3E5E">Marked by hand</span></td><td>5 / 12</td><td style="text-align: right"><span style="display: inline-flex; gap: 6px"><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Present</button><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: none; font-size: 13px; font-weight: 700; cursor: pointer; background: #991B1B; color: #FFFFFF">Absent</button></span></td></tr>
+<tr><th scope="row" style="font-weight: 700">CAGS-1877</th><td>Hiruni Gunasekara</td><td style="color: #555874">Not checked in</td><td>3 / 12</td><td style="text-align: right"><span style="display: inline-flex; gap: 6px"><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Present</button><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Absent</button></span></td></tr>
+<tr><th scope="row" style="font-weight: 700">CAGS-2205</th><td>Malith Senanayake</td><td style="color: #555874">Not checked in</td><td>4 / 12</td><td style="text-align: right"><span style="display: inline-flex; gap: 6px"><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Present</button><button type="button" style="height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #3B3E5E; font-size: 13px; font-weight: 600; cursor: pointer">Absent</button></span></td></tr>
+</tbody>
+</table>
+</section>
+<div style="font-size: 13px; color: #555874">Every change updates the student's profile straight away. When a student reaches 12 / 12, they and the office get a completion message.</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

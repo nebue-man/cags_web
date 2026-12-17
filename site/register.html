@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration form · CAGS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+input,select,button{font-family:inherit}
+input:focus,select:focus{outline:2px solid #1523A2;outline-offset:1px}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+<div style="min-height: 100vh; background: #F2F1FB; color: #17193A; display: flex; flex-wrap: wrap">
+<aside style="flex: 1 1 360px; box-sizing: border-box; background: #17193A; color: #FFFFFF; padding: 40px; display: flex; flex-direction: column; gap: 28px">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><span style="font-weight: 700; font-size: 18px; letter-spacing: 0.04em">CAGS</span></a>
+<h1 class="serif" style="margin: 24px 0 0; font-size: 52px; line-height: 1.02">Join the <em style="color: #EED28D">academy</em>.</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9CAE3">Fill in the form once. After our office reviews it, you'll receive your student ID and password by email.</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 15px">
+<li style="display: flex; gap: 14px; align-items: flex-start"><span style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 99px; background: #EED28D; color: #17193A; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><span style="padding-top: 5px">Submit this registration form</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 99px; border: 1px solid #4A4D7A; color: #C9CAE3; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><span style="padding-top: 5px; color: #C9CAE3">Office reviews and creates your profile</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start"><span style="width: 32px; height: 32px; flex-shrink: 0; border-radius: 99px; border: 1px solid #4A4D7A; color: #C9CAE3; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><span style="padding-top: 5px; color: #C9CAE3">Get your student ID + password by email, then log in to CAGS Hub</span></li>
+</ol>
+<div style="margin-top: auto; font-size: 14px; color: #C9CAE3">Already have a student ID? <a href="hub-login.html" style="color: #EED28D; font-weight: 700">Log in to CAGS Hub</a></div>
+</aside>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 56px 48px; display: flex; flex-direction: column; gap: 24px; max-width: 820px">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #1523A2">STUDENT REGISTRATION</div><h2 class="serif" style="margin: 0; font-size: 44px">Registration form</h2></div>
+<form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Full name (as on NIC)<input type="text" value="Kavindi Fernando" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">NIC number<input type="text" value="200012345678" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"><span style="font-size: 12px; font-weight: 500; color: #555874">One registration per NIC. Old or new format.</span></label><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Gender<select required style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"><option value="" disabled>Select gender</option><option selected>Female</option><option>Male</option><option>Prefer not to say</option></select></label><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Profession<select required style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"><option value="" disabled>Select profession</option><option>Student</option><option>Gem trader / dealer</option><option>Jeweller</option><option>Gem cutter / lapidary</option><option selected>Private sector employee</option><option>Government employee</option><option>Self-employed / business owner</option><option>Other</option></select></label><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Your profession <span style="font-weight: 500; color: #555874">(shown only when Profession is Other)</span><input type="text" placeholder="e.g. Gem valuer" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Mobile number<input type="tel" value="077 123 4567" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">WhatsApp <span style="font-weight: 500; color: #555874">(optional)</span><input type="tel" placeholder="Same as mobile" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Email address<input type="email" value="kavindi@example.com" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"><span style="font-size: 12px; font-weight: 500; color: #555874">Your student ID and password are sent here.</span></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Course you're interested in <span style="font-weight: 500; color: #555874">(optional)</span><select style="height: 50px; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 15px; font-weight: 400; background: #FFFFFF"><option>Trading Gemmology</option><option>Geuda Heat Treatment</option><option>CAD Jewellery Designing</option><option>Master Gem Cutting</option><option>Not sure yet</option></select></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Address<input type="text" placeholder="House no., street, city" style="height: 50px; box-sizing: border-box; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 14px; font-size: 15px; font-weight: 400; background: #FFFFFF"></label>
+</form>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #3B3E5E"><input type="checkbox" checked style="width: 18px; height: 18px; accent-color: #1523A2; margin-top: 1px">I agree to the <a href="#">Terms of service</a> and <a href="#">Privacy policy</a>.</label>
+<button type="button" onClick="{{ send }}" style="align-self: flex-start; height: 52px; padding: 0 32px; border: none; border-radius: 99px; background: #1523A2; color: #FFFFFF; font-size: 16px; font-weight: 700; cursor: pointer">Submit registration</button>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding-top: 40px">
+<div style="width: 72px; height: 72px; border-radius: 99px; background: #FBF3DC; display: flex; align-items: center; justify-content: center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#9A7A22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3z"></path><path d="M3 7l9 6 9-6"></path></svg></div>
+<h2 class="serif" style="margin: 0; font-size: 48px">Registration received</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3B3E5E; max-width: 520px">Thank you, Kavindi. Our office will review your details and email your <b>student ID and password</b> to kavindi@example.com within [X working days].</p>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 16px 20px; font-size: 14px; color: #555874">Reference no. <b style="color: #17193A">REG-2026-0418</b> · Questions? WhatsApp +94 77 757 2970</div>
+<a href="index.html" style="height: 52px; padding: 0 28px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #17193A; font-size: 15px; font-weight: 600; display: flex; align-items: center; text-decoration: none">Back to website</a>
+</div>
+</sc-if>
+</main>
+</div>
+</template>
+<script src="dc-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sent: false }; }
+  renderVals() {
+    return { sent: this.state.sent, notSent: !this.state.sent, send: () => this.setState({ sent: true }) };
+  }
+}
+DCmount(Component);
+</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notifications</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+summary::-webkit-details-marker{display:none}
+input,select,button,textarea{font-family:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #ECECF6;padding:12px 16px;text-align:left;vertical-align:middle}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+</style>
+</helmet>
+<div style="min-height: 1050px; background: #F2F1FB; color: #17193A">
+<header style="background: #17193A">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="SiteHome2.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><span style="font-weight: 700; font-size: 18px; letter-spacing: 0.04em">CAGS</span><span style="font-size: 13px; color: #EED28D">Hub</span></a>
+<div style="display: flex; align-items: center; gap: 14px"><a href="SiteHome2.dc.html" style="color: #C9CAE3; font-size: 14px; text-decoration: none; padding: 12px 4px">Website</a><a href="SiteHubNotifications.dc.html" aria-label="Notifications, 4 unread" style="position: relative; width: 44px; height: 44px; box-sizing: border-box; border-radius: 99px; border: 1px solid #4A4D7A; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"></path><path d="M10 20a2 2 0 0 0 4 0"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border-radius: 99px; background: #EED28D; color: #17193A; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span></a><details style="position: relative"><summary aria-label="Account menu" style="list-style: none; cursor: pointer; width: 44px; height: 44px; border-radius: 99px; background: #EED28D; color: #17193A; font-weight: 700; display: flex; align-items: center; justify-content: center">KF</summary>
+<div style="position: absolute; right: 0; top: 54px; z-index: 20; width: 250px; background: #FFFFFF; color: #17193A; border-radius: 16px; box-shadow: 0 20px 50px rgba(23,25,58,0.25); padding: 8px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 10px 12px 12px; border-bottom: 1px solid #ECECF6; margin-bottom: 4px"><div style="font-weight: 700">Kavindi Fernando</div><div style="font-size: 13px; color: #555874">CAGS-0142 · kavindi@example.com</div></div>
+<a href="SiteHubAccount.dc.html" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #17193A; text-decoration: none">Edit profile</a>
+<a href="SiteHubAccount.dc.html#password" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #17193A; text-decoration: none">Change password</a>
+<a href="SiteHubAccount.dc.html#alerts" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #17193A; text-decoration: none">Notification settings</a>
+<a href="SiteLogin.dc.html" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #991B1B; text-decoration: none; border-top: 1px solid #ECECF6; margin-top: 4px">Log out</a>
+</div>
+</details></div>
+</div>
+</header>
+<div style="max-width: 1280px; margin: 0 auto; padding: 28px 32px 64px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<aside style="flex: 1 1 240px; max-width: 280px; display: flex; flex-direction: column; gap: 16px">
+<nav style="background: #FFFFFF; border-radius: 22px; padding: 14px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 8px 12px 14px; border-bottom: 1px solid #ECECF6; margin-bottom: 8px"><div style="font-weight: 700">Kavindi Fernando</div><div style="font-size: 13px; color: #555874">Student ID <b style="color: #1523A2">CAGS-0142</b></div></div>
+<a href="SiteProfile.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Dashboard</a>
+<a href="SitePortalCourses.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Courses</a>
+<a href="SiteEnrolledCourse.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">My classes</a>
+<a href="SiteHubAttendance.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Attendance</a>
+<a href="SiteHubResults.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Results &amp; reports</a>
+<a href="SiteHubPayments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Payments</a>
+<a href="SiteHubNotifications.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 700; background: #E6E7F8; color: #1523A2;">Notifications<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">4</span></a>
+</nav>
+<section aria-label="My attendance QR" style="background: #FFFFFF; border-radius: 22px; padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #1523A2">MY ATTENDANCE QR</div>
+<div style="padding: 8px; border-radius: 14px; border: 1px solid #ECECF6; line-height: 0"><svg width="132" height="132" viewBox="-2 -2 29 29" role="img" aria-label="Attendance QR code for CAGS-0142" shape-rendering="crispEdges"><rect x="-2" y="-2" width="29" height="29" fill="#FFFFFF"></rect><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM24 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM8 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM0 13h1v1h-1zM2 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM23 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM11 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM13 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1z" fill="#17193A"></path></svg></div>
+<div style="font-size: 12px; color: #555874; line-height: 1.5">Show this at the class gate</div>
+<a href="#" style="width: 100%; height: 40px; box-sizing: border-box; border-radius: 99px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">Download QR</a>
+</section>
+</aside>
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap"><div><h1 class="serif" style="margin: 0; font-size: 44px">Notifications</h1><p style="margin: 6px 0 0; font-size: 15px; color: #555874">Submissions, class reminders, bookings, results and payments. Important ones also arrive by SMS.</p></div><button type="button" onClick="{{ readAll }}" style="height: 44px; padding: 0 18px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Mark all as read</button></div>
+<div role="tablist" style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" role="tab" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 8px 0">
+<sc-for list="{{ items }}" as="n" hint-placeholder-count="6">
+<div style="{{ n.row }}">
+<span style="{{ n.icon }}">{{ n.glyph }}</span>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; gap: 10px"><span style="font-size: 15px; font-weight: 700">{{ n.title }}</span><span style="font-size: 12px; color: #555874; white-space: nowrap">{{ n.when }}</span></div>
+<span style="font-size: 14px; line-height: 1.5; color: #3B3E5E">{{ n.body }}</span>
+<sc-if value="{{ n.hasAction }}" hint-placeholder-val="{{ false }}"><a href="{{ n.href }}" style="align-self: flex-start; margin-top: 4px; font-size: 13px; font-weight: 700">{{ n.action }}</a></sc-if>
+</div>
+<sc-if value="{{ n.unread }}" hint-placeholder-val="{{ true }}"><span aria-label="Unread" style="width: 10px; height: 10px; flex-shrink: 0; margin-top: 6px; border-radius: 99px; background: #1523A2"></span></sc-if>
+</div>
+</sc-for>
+</section>
+<div style="font-size: 13px; color: #555874">Choose which notifications also come by SMS or email in <a href="SiteHubAccount.dc.html#alerts">Notification settings</a> (profile picture, top right).</div>
+
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1050}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: 'all', read: false }; }
+  renderVals() {
+    const { tab, read } = this.state;
+    const all = [
+      { k: 'asg', kind: 'bad', title: 'Upload failed — Assignment 2', body: 'Your file was larger than 20 MB. Please upload a smaller PDF before Fri 18 Dec, 11:59 PM.', when: '10 min ago', unread: true, action: 'Try again', href: 'SiteCourseAssignments.dc.html' },
+      { k: 'class', kind: 'info', title: 'Online class in 1 hour', body: 'Trading Gemmology · Tue 15 Dec · 9:00 AM. The join link is ready.', when: '1 h ago', unread: true, action: 'Join online class', href: 'SiteEnrolledCourse.dc.html' },
+      { k: 'asg', kind: 'good', title: 'Assignment submitted', body: 'Assignment 1 — Refractive index report was received on 3 Dec, 6:14 PM.', when: '3 Dec', unread: false, action: '', href: '' },
+      { k: 'results', kind: 'good', title: 'New result published', body: 'Assignment 1 — Refractive index report: 82 / 100.', when: 'Yesterday', unread: true, action: 'View results', href: 'SiteHubResults.dc.html' },
+      { k: 'class', kind: 'info', title: 'Practical booking confirmed', body: 'Topic 9 · Tue 15 Dec · 9:00 – 11:00 AM · Lab 1. Show your QR at the gate.', when: 'Yesterday', unread: true, action: 'My practicals', href: 'SiteCoursePracticals.dc.html' },
+      { k: 'class', kind: 'warn', title: 'Recording removed tomorrow', body: 'Online class — 8 Dec will no longer be available after 14 Dec.', when: '2 days ago', unread: false, action: 'Watch now', href: 'SiteCourseRecordings.dc.html' },
+      { k: 'pay', kind: 'warn', title: 'Installment due soon', body: 'CAD Jewellery Designing · Installment 1 · due 12 Jan.', when: '2 days ago', unread: false, action: 'Pay now', href: 'SiteHubPayments.dc.html' }
+    ];
+    const tone = { good: ['#DDF3E8', '#146C43', '✓'], bad: ['#FEE2E2', '#991B1B', '!'], info: ['#E6E7F8', '#1523A2', 'i'], warn: ['#FBF3DC', '#6B5214', '!'] };
+    const defs = [['all', 'All'], ['unread', 'Unread'], ['class', 'Classes'], ['asg', 'Assignments'], ['results', 'Results'], ['pay', 'Payments']];
+    const tabs = defs.map(([id, label]) => ({ label,
+      style: 'height: 40px; padding: 0 16px; border-radius: 99px; font-size: 14px; font-weight: 600; cursor: pointer; ' + (tab === id ? 'border: none; background: #17193A; color: #FFFFFF;' : 'border: 1px solid #D5D5EA; background: #FFFFFF; color: #17193A;'),
+      pick: () => this.setState({ tab: id }) }));
+    const items = all.filter((n) => tab === 'all' || (tab === 'unread' ? n.unread && !read : n.k === tab)).map((n) => {
+      const u = n.unread && !read, t = tone[n.kind];
+      return { ...n, unread: u, hasAction: !!n.action, glyph: t[2],
+        row: 'display: flex; gap: 14px; align-items: flex-start; padding: 16px 22px; border-bottom: 1px solid #ECECF6; ' + (u ? 'background: #F7F7FC;' : ''),
+        icon: 'width: 36px; height: 36px; flex-shrink: 0; border-radius: 99px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; background: ' + t[0] + '; color: ' + t[1] + ';' };
+    });
+    return { tabs, items, readAll: () => this.setState({ read: true }) };
+  }
+}
+
+</script>
+</body>
+</html>

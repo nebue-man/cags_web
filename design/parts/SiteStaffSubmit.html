@@ -1,0 +1,28 @@
+<div><h1 class="serif" style="margin: 0; font-size: 40px">Submit for approval</h1><div style="font-size: 14px; color: #555874; margin-top: 4px">Prepare a change here. It goes live only after an admin approves it.</div></div>
+<div role="tablist" style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" role="tab" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<section style="background: #FFFFFF; border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 17px">{{ heading }}</h2>
+<form style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; align-items: end">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Course<select style="height: 44px; border-radius: 10px; border: 1px solid #D5D5EA; padding: 0 10px; font-size: 14px; background: #FFFFFF"><option>Trading Gemmology</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Batch<select style="height: 44px; border-radius: 10px; border: 1px solid #D5D5EA; padding: 0 10px; font-size: 14px; background: #FFFFFF"><option>Batch 38</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">{{ fieldA }}<input type="text" value="{{ valueA }}" style="height: 44px; box-sizing: border-box; border-radius: 10px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 14px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">{{ fieldB }}<input type="text" value="{{ valueB }}" style="height: 44px; box-sizing: border-box; border-radius: 10px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 14px"></label>
+</form>
+<div style="border: 1.5px dashed #B8B9D6; border-radius: 14px; padding: 16px; text-align: center; font-size: 14px; color: #3B3E5E">{{ dropText }}</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Note for the admin<input type="text" placeholder="Why is this change needed?" style="height: 44px; box-sizing: border-box; border-radius: 10px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 14px"></label>
+<div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap"><button type="button" onClick="{{ send }}" style="height: 46px; padding: 0 22px; border-radius: 99px; border: none; background: #1523A2; color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer">Send for admin approval</button><span style="font-size: 13px; color: #555874">Students won't see it until it's approved.</span></div>
+</section>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<section style="background: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; background: #FBF3DC; color: #6B5214">Waiting for admin approval</span>
+<h2 class="serif" style="margin: 0; font-size: 32px">Sent to the admin</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3B3E5E">Your {{ kindLower }} is in the approval queue. You'll get a notification when it's approved or rejected.</p>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><a href="SiteStaffRequests.dc.html" style="height: 44px; padding: 0 18px; border-radius: 99px; background: #17193A; color: #FFFFFF; font-size: 14px; font-weight: 700; display: flex; align-items: center; text-decoration: none">View my requests</a><button type="button" onClick="{{ again }}" style="height: 44px; padding: 0 18px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Submit another</button></div>
+</section>
+</sc-if>

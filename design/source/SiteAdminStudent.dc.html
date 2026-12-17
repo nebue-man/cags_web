@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Admin student record</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #ECECF6;padding:12px 20px;text-align:left}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+</style>
+</helmet>
+<div style="background: #F2F1FB; color: #17193A">
+<div style="display: flex; flex-wrap: wrap; min-height: 900px">
+<nav style="flex: 1 1 232px; box-sizing: border-box; background: #17193A; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px 22px; color: #FFFFFF"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><div><div style="font-weight: 700">CAGS</div><div style="font-size: 12px; color: #C9CAE3">Admin panel</div></div></div>
+<a href="SiteAdminDashboard.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Dashboard</a>
+<a href="SiteAdminRegistrations.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Registrations<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">12</span></a>
+<a href="SiteAdminPayments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Payments<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">5</span></a>
+<a href="SiteAdminStudents.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 700; color: #17193A; background: #EED28D;">Students</a>
+<a href="SiteAdminCourseContent.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Courses &amp; content</a>
+<a href="SiteAdminPracticalSlots.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Practical slots</a>
+<a href="SiteAdminAssignments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Assignments</a>
+<a href="SiteAdminRecordings.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Recordings</a>
+<a href="SiteAdminInstallments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Installment plans</a>
+<a href="SiteAdminAttendance.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Attendance</a>
+<a href="SiteGateScanner.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">QR gate scanner</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="font-size: 14px; color: #555874"><a href="SiteAdminStudents.dc.html">Students</a> / 0142</div>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+<div data-picture-slot style="width: 80px; height: 80px; border-radius: 99px; background: #E6E7F8; color: #555874; display: flex; align-items: center; justify-content: center; font-size: 12px">Photo</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px"><h1 class="serif" style="margin: 0; font-size: 38px">Kavindi Fernando</h1><div style="font-size: 14px; color: #555874">Student ID <b style="color: #1523A2">CAGS-0142</b> · NIC 200012345678 · 077 123 4567 · kavindi@example.com</div></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" style="height: 44px; padding: 0 16px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #17193A; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Reset QR</button><button type="button" style="height: 44px; padding: 0 16px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #17193A; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Record payment</button><button type="button" style="height: 44px; padding: 0 18px; border-radius: 99px; border: none; background: #1523A2; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer">+ Enroll in course</button></div>
+</section>
+<section style="background: #FFFFFF; border-radius: 22px; overflow-x: auto">
+<div style="padding: 20px 20px 8px; display: flex; justify-content: space-between; align-items: center; gap: 12px"><h2 style="margin: 0; font-size: 17px">Enrollments (3)</h2><span style="font-size: 13px; color: #555874">One student record · many courses</span></div>
+<table class="t" style="width: 100%; min-width: 760px; font-size: 14px">
+<thead><tr>
+<th scope="col" style="width: 26%; font-size: 12px; font-weight: 600; color: #555874">Course</th>
+<th scope="col" style="width: 12%; font-size: 12px; font-weight: 600; color: #555874">Batch</th>
+<th scope="col" style="width: 12%; font-size: 12px; font-weight: 600; color: #555874">Mode</th>
+<th scope="col" style="width: 16%; font-size: 12px; font-weight: 600; color: #555874">Payment</th>
+<th scope="col" style="width: 18%; font-size: 12px; font-weight: 600; color: #555874">Progress</th>
+<th scope="col" style="width: 16%; font-size: 12px; font-weight: 600; color: #555874">Status</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 700">Trading Gemmology</th><td>38</td><td>Physical</td><td>Paid in full</td><td>Practicals 7 / 12</td><td><span style="font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #E6E7F8; color: #1523A2">Active</span></td></tr>
+<tr><th scope="row" style="font-weight: 700">CAD Jewellery Designing</th><td>[no]</td><td>Physical</td><td style="color: #8A5A00; font-weight: 600">Pending</td><td>Starts [date]</td><td><span style="font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #FBF3DC; color: #6B5214">Pending payment</span></td></tr>
+<tr><th scope="row" style="font-weight: 700">Master Gem Cutting</th><td>[no]</td><td>Physical</td><td>Paid in full</td><td>6 / 6 days</td><td><span style="font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 99px; background: #DDF3E8; color: #146C43">Finished · certificate issued</span></td></tr>
+</tbody>
+</table>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start">
+<section style="flex: 1 1 340px; background: #FFFFFF; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px">Practical attendance · Trading Gemmology</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+<span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span><span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span><span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span><span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">5</span><span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">6</span><span style="height: 36px; border-radius: 8px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</span><span style="height: 36px; box-sizing: border-box; border-radius: 8px; border: 1.5px dashed #1523A2; color: #1523A2; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">8</span><span style="height: 36px; box-sizing: border-box; border-radius: 8px; border: 1.5px dashed #1523A2; color: #1523A2; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">9</span><span style="height: 36px; border-radius: 8px; background: #ECECF6; color: #555874; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">10</span><span style="height: 36px; border-radius: 8px; background: #ECECF6; color: #555874; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">11</span><span style="height: 36px; border-radius: 8px; background: #ECECF6; color: #555874; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">12</span>
+</div>
+<div style="font-size: 13px; color: #555874">Attended 7 · booked 2 · no-shows 0 · updated live from QR scans</div>
+</section>
+<section style="flex: 1 1 340px; background: #FFFFFF; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px">Activity</h2>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>Booked Topic 8 and Topic 9</span><span style="color: #555874; white-space: nowrap">Today</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>Enrolled in CAD Jewellery Designing</span><span style="color: #555874; white-space: nowrap">3 days ago</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>Checked in by QR at Lab 1 gate · Topic 7 · 9:02 AM</span><span style="color: #555874; white-space: nowrap">5 Dec</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span>Account created · NIC verified unique</span><span style="color: #555874; white-space: nowrap">Mar 2026</span></div>
+</section>
+</div>
+</main>
+</div>
+
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

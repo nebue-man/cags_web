@@ -1,0 +1,27 @@
+<div><h1 class="serif" style="margin: 0; font-size: 44px">Attendance</h1><p style="margin: 6px 0 0; font-size: 15px; color: #555874">Updated automatically each time your QR is scanned at the gate.</p></div>
+<div role="group" aria-label="Choose a course" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<sc-for list="{{ courses }}" as="c" hint-placeholder-count="3">
+<button type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}"><span style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 700">{{ c.name }}</span><span style="{{ c.tagStyle }}">{{ c.tag }}</span></span><span style="font-size: 13px; color: #555874">{{ c.meta }}</span><span style="height: 8px; border-radius: 99px; background: #ECECF6; overflow: hidden; display: block"><span style="{{ c.bar }}"></span></span></button>
+</sc-for>
+</div>
+<section style="background: #FFFFFF; border-radius: 22px; overflow-x: auto">
+<div style="padding: 20px 20px 10px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 17px">Check-in history</h2>
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center">
+<div role="group" aria-label="Show class type" style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{ filters }}" as="f" hint-placeholder-count="4"><button type="button" onClick="{{ f.pick }}" style="{{ f.style }}">{{ f.label }}</button></sc-for>
+</div>
+<div role="group" aria-label="Sort" style="display: flex; gap: 6px; align-items: center; font-size: 13px; color: #555874">Sort:
+<sc-for list="{{ sorts }}" as="s" hint-placeholder-count="3"><button type="button" onClick="{{ s.pick }}" style="{{ s.style }}">{{ s.label }}</button></sc-for>
+</div>
+</div>
+<div style="font-size: 13px; color: #555874">Course: <b style="color: #17193A">{{ courseName }}</b> · showing {{ count }} sessions · tap a course card above to switch</div>
+</div>
+<div role="table" aria-label="Check-in history" style="min-width: 600px">
+<div role="row" style="display: grid; grid-template-columns: 1.1fr 0.8fr 1.8fr 1.2fr 0.9fr; gap: 12px; align-items: center; padding: 12px 20px; border-bottom: 1px solid #ECECF6; font-size: 12px; font-weight: 600; color: #555874"><span role="columnheader">Date</span><span role="columnheader">Type</span><span role="columnheader">Class</span><span role="columnheader">Check-in</span><span role="columnheader">Status</span></div>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="6">
+<div role="row" style="display: grid; grid-template-columns: 1.1fr 0.8fr 1.8fr 1.2fr 0.9fr; gap: 12px; align-items: center; padding: 12px 20px; border-bottom: 1px solid #ECECF6; font-size: 14px"><span role="cell">{{ r.date }}</span><span role="cell"><span style="{{ r.typeStyle }}">{{ r.type }}</span></span><span role="cell" style="font-weight: 600">{{ r.cls }}</span><span role="cell">{{ r.how }}</span><span role="cell"><span style="{{ r.statusStyle }}">{{ r.status }}</span></span></div>
+</sc-for>
+</div>
+<sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}"><div style="padding: 28px 20px; text-align: center; font-size: 14px; color: #555874">{{ emptyText }}</div></sc-if>
+</section>

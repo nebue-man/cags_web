@@ -1,0 +1,20 @@
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap"><div><h1 class="serif" style="margin: 0; font-size: 44px">Notifications</h1><p style="margin: 6px 0 0; font-size: 15px; color: #555874">Submissions, class reminders, bookings, results and payments. Important ones also arrive by SMS.</p></div><button type="button" onClick="{{ readAll }}" style="height: 44px; padding: 0 18px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Mark all as read</button></div>
+<div role="tablist" style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+<button type="button" role="tab" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 8px 0">
+<sc-for list="{{ items }}" as="n" hint-placeholder-count="6">
+<div style="{{ n.row }}">
+<span style="{{ n.icon }}">{{ n.glyph }}</span>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; gap: 10px"><span style="font-size: 15px; font-weight: 700">{{ n.title }}</span><span style="font-size: 12px; color: #555874; white-space: nowrap">{{ n.when }}</span></div>
+<span style="font-size: 14px; line-height: 1.5; color: #3B3E5E">{{ n.body }}</span>
+<sc-if value="{{ n.hasAction }}" hint-placeholder-val="{{ false }}"><a href="{{ n.href }}" style="align-self: flex-start; margin-top: 4px; font-size: 13px; font-weight: 700">{{ n.action }}</a></sc-if>
+</div>
+<sc-if value="{{ n.unread }}" hint-placeholder-val="{{ true }}"><span aria-label="Unread" style="width: 10px; height: 10px; flex-shrink: 0; margin-top: 6px; border-radius: 99px; background: #1523A2"></span></sc-if>
+</div>
+</sc-for>
+</section>
+<div style="font-size: 13px; color: #555874">Choose which notifications also come by SMS or email in <a href="SiteHubAccount.dc.html#alerts">Notification settings</a> (profile picture, top right).</div>

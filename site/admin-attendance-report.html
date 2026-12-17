@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance report · CAGS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+summary::-webkit-details-marker{display:none}
+input,select,button,textarea{font-family:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #ECECF6;padding:12px 16px;text-align:left;vertical-align:middle}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+.tp th,.tp td{padding:10px 8px}.tp th:first-child,.tp td:first-child{padding-left:16px}
+</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<template id="dc-template">
+<div style="min-height: 100vh; background: #F2F1FB; color: #17193A; display: flex; flex-wrap: wrap">
+<nav style="flex: 1 1 232px; box-sizing: border-box; background: #17193A; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px 22px; color: #FFFFFF"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><div><div style="font-weight: 700">CAGS</div><div style="font-size: 12px; color: #C9CAE3">Admin panel</div></div></div>
+<a href="admin-dashboard.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Dashboard</a>
+<a href="admin-approvals.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Approvals<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">6</span></a>
+<a href="admin-registrations.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Registrations<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">12</span></a>
+<a href="admin-payments.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Payments<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">5</span></a>
+<a href="admin-students.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Students</a>
+<a href="admin-course-content.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Courses &amp; content</a>
+<a href="admin-practical-slots.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Practical slots</a>
+<a href="admin-assignments.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Assignments</a>
+<a href="admin-recordings.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Recordings</a>
+<a href="admin-installments.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Installment plans</a>
+<a href="admin-staff.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Staff accounts</a>
+<a href="admin-attendance.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 700; color: #17193A; background: #EED28D;">Attendance</a>
+<a href="gate-scanner.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">QR gate scanner</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap"><div><h1 class="serif" style="margin: 0; font-size: 40px">Attendance report</h1><div style="font-size: 14px; color: #555874; margin-top: 4px">Attendance for every student, built from QR check-ins and office marks.</div></div><div style="display: flex; gap: 10px"><button type="button" style="height: 44px; padding: 0 18px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 14px; font-weight: 600; cursor: pointer">Export Excel</button><button type="button" style="height: 44px; padding: 0 18px; border-radius: 99px; border: none; background: #1523A2; color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer">Download PDF</button></div></div>
+<nav aria-label="Attendance views" style="display: flex; gap: 8px; flex-wrap: wrap"><a href="admin-attendance.html" style="height: 44px; padding: 0 18px; border-radius: 99px; background: #FFFFFF; border: 1px solid #D5D5EA; color: #17193A; font-size: 14px; font-weight: 600; display: flex; align-items: center; text-decoration: none">Mark attendance</a><a href="admin-attendance-report.html" style="height: 44px; padding: 0 18px; border-radius: 99px; background: #17193A; color: #FFFFFF; font-size: 14px; font-weight: 600; display: flex; align-items: center; text-decoration: none">Attendance report</a></nav>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center"><span style="width: 64px; font-size: 13px; font-weight: 600; color: #555874">Course</span><sc-for list="{{ courseChips }}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{ c.pick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center"><span style="width: 64px; font-size: 13px; font-weight: 600; color: #555874">Batch</span><sc-for list="{{ batchChips }}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{ c.pick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center"><span style="width: 64px; font-size: 13px; font-weight: 600; color: #555874">Sort by</span><sc-for list="{{ sortChips }}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{ c.pick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for>
+<label style="display: flex; margin-left: auto; gap: 8px; align-items: center; font-size: 13px; color: #555874">Period<select style="height: 38px; border-radius: 99px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 13px; background: #FFFFFF"><option>Whole course</option><option>This month</option><option>Last 30 days</option><option>Custom dates</option></select></label></div>
+</section>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px">
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Students in report</div><div style="font-size: 26px; font-weight: 700">{{ shown }}</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Average attendance</div><div style="font-size: 26px; font-weight: 700; color: #1523A2">{{ avg }}%</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">At risk (under 75%)</div><div style="font-size: 26px; font-weight: 700; color: #991B1B">{{ risk }}</div></div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 16px 18px"><div style="font-size: 13px; color: #555874">Completed</div><div style="font-size: 26px; font-weight: 700; color: #146C43">{{ done }}</div></div>
+</div>
+<section style="background: #FFFFFF; border-radius: 22px; overflow-x: auto">
+<div role="table" aria-label="Attendance report" style="min-width: 900px">
+<div role="row" style="display: grid; grid-template-columns: 0.9fr 1.4fr 1.3fr 0.7fr 0.9fr 1.3fr 0.7fr 1fr; gap: 10px; align-items: center; padding: 12px 20px; border-bottom: 1px solid #ECECF6; font-size: 12px; font-weight: 600; color: #555874"><span role="columnheader">Student ID</span><span role="columnheader">Name</span><span role="columnheader">Course</span><span role="columnheader">Batch</span><span role="columnheader">Attended</span><span role="columnheader">Attendance</span><span role="columnheader">Absent</span><span role="columnheader">Status</span></div>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="8">
+<div role="row" style="display: grid; grid-template-columns: 0.9fr 1.4fr 1.3fr 0.7fr 0.9fr 1.3fr 0.7fr 1fr; gap: 10px; align-items: center; padding: 12px 20px; border-bottom: 1px solid #ECECF6; font-size: 14px"><span role="cell" style="font-weight: 700">{{ r.id }}</span><span role="cell">{{ r.name }}</span><span role="cell">{{ r.course }}</span><span role="cell">{{ r.batch }}</span><span role="cell">{{ r.att }} / {{ r.total }}</span><span role="cell" style="display: flex; align-items: center; gap: 8px"><span style="flex: 1; height: 8px; border-radius: 99px; background: #ECECF6; overflow: hidden; display: block"><span style="{{ r.bar }}"></span></span><b style="font-size: 13px; min-width: 36px">{{ r.pct }}%</b></span><span role="cell">{{ r.abs }}</span><span role="cell"><span style="{{ r.statusStyle }}">{{ r.status }}</span></span></div>
+</sc-for>
+</div>
+<sc-if value="{{ empty }}" hint-placeholder-val="{{ false }}"><div style="padding: 28px; text-align: center; font-size: 14px; color: #555874">No students match these filters.</div></sc-if>
+</section>
+
+</main>
+</div>
+</template>
+<script src="dc-runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { course: 'all', batch: 'all', sort: 'course' }; }
+  renderVals() {
+    const { course, batch, sort } = this.state;
+    const data = [
+      ['CAGS-0142', 'Kavindi Fernando', 'Trading Gemmology', '38', 14, 18, 'progress'],
+      ['CAGS-0761', 'Ruwan Jayasinghe', 'Trading Gemmology', '38', 18, 18, 'done'],
+      ['CAGS-1530', 'Chathura Dissanayake', 'Trading Gemmology', '38', 9, 18, 'progress'],
+      ['CAGS-1877', 'Hiruni Gunasekara', 'Trading Gemmology', '39', 7, 12, 'progress'],
+      ['CAGS-2205', 'Malith Senanayake', 'Trading Gemmology', '39', 11, 12, 'progress'],
+      ['CAGS-2311', 'Dinuka Rathnayake', 'Trading Gemmology', '39', 4, 12, 'progress'],
+      ['CAGS-0417', 'Nuwan Perera', 'CAD Jewellery', 'C-2', 10, 12, 'progress'],
+      ['CAGS-0988', 'Shalini Rajan', 'CAD Jewellery', 'C-2', 12, 12, 'done'],
+      ['CAGS-0142', 'Kavindi Fernando', 'Master Gem Cutting', 'G-5', 6, 6, 'done'],
+      ['CAGS-0333', 'Mohamed Rizwan', 'Master Gem Cutting', 'G-5', 4, 6, 'progress']
+    ].map(([id, name, c, b, att, total, st]) => ({ id, name, course: c, batch: b, att, total, st, pct: Math.round(att / total * 100) }));
+    const chip = (on) => 'height: 36px; padding: 0 14px; border-radius: 99px; font-size: 13px; font-weight: 600; cursor: pointer; ' + (on ? 'border: none; background: #17193A; color: #FFFFFF;' : 'border: 1px solid #D5D5EA; background: #FFFFFF; color: #17193A;');
+    const courses = ['all', 'Trading Gemmology', 'CAD Jewellery', 'Master Gem Cutting'];
+    const courseChips = courses.map((c) => ({ label: c === 'all' ? 'All courses' : c, style: chip(course === c), pick: () => this.setState({ course: c, batch: 'all' }) }));
+    const batches = ['all'].concat([...new Set(data.filter((r) => course === 'all' || r.course === course).map((r) => r.batch))]);
+    const batchChips = batches.map((b) => ({ label: b === 'all' ? 'All batches' : 'Batch ' + b, style: chip(batch === b), pick: () => this.setState({ batch: b }) }));
+    const sorts = [['course', 'Course'], ['batch', 'Batch'], ['low', 'Lowest attendance'], ['id', 'Student ID']];
+    const sortChips = sorts.map(([id, label]) => ({ label, style: chip(sort === id), pick: () => this.setState({ sort: id }) }));
+    let rows = data.filter((r) => (course === 'all' || r.course === course) && (batch === 'all' || r.batch === batch));
+    const cmp = { course: (a, b) => a.course.localeCompare(b.course) || a.batch.localeCompare(b.batch) || a.id.localeCompare(b.id),
+      batch: (a, b) => a.batch.localeCompare(b.batch) || a.course.localeCompare(b.course) || a.id.localeCompare(b.id),
+      low: (a, b) => a.pct - b.pct, id: (a, b) => a.id.localeCompare(b.id) || a.course.localeCompare(b.course) };
+    rows = rows.slice().sort(cmp[sort]);
+    const pill = 'font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; white-space: nowrap; ';
+    const out = rows.map((r) => {
+      const risk = r.st !== 'done' && r.pct < 75;
+      return { ...r, abs: r.total - r.att,
+        bar: 'display: block; height: 100%; width: ' + r.pct + '%; background: ' + (risk ? '#B91C1C' : '#1523A2') + ';',
+        status: r.st === 'done' ? 'Completed' : risk ? 'At risk' : 'On track',
+        statusStyle: pill + (r.st === 'done' ? 'background: #DDF3E8; color: #146C43;' : risk ? 'background: #FEE2E2; color: #991B1B;' : 'background: #E6E7F8; color: #1523A2;') };
+    });
+    const avg = out.length ? Math.round(out.reduce((s, r) => s + r.pct, 0) / out.length) : 0;
+    return { courseChips, batchChips, sortChips, rows: out, shown: out.length, avg,
+      risk: out.filter((r) => r.status === 'At risk').length, done: out.filter((r) => r.status === 'Completed').length, empty: out.length === 0 };
+  }
+}
+DCmount(Component);
+</script>
+</body>
+</html>

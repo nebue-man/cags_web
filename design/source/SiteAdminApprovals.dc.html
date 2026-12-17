@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Approvals</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+summary::-webkit-details-marker{display:none}
+input,select,button,textarea{font-family:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #ECECF6;padding:12px 16px;text-align:left;vertical-align:middle}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+.tp th,.tp td{padding:10px 8px}.tp th:first-child,.tp td:first-child{padding-left:16px}
+</style>
+</helmet>
+<div style="min-height: 1000px; background: #F2F1FB; color: #17193A; display: flex; flex-wrap: wrap">
+<nav style="flex: 1 1 232px; box-sizing: border-box; background: #17193A; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 0 8px 22px; color: #FFFFFF"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><div><div style="font-weight: 700">CAGS</div><div style="font-size: 12px; color: #C9CAE3">Admin panel</div></div></div>
+<a href="SiteAdminDashboard.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Dashboard</a>
+<a href="SiteAdminApprovals.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 700; color: #17193A; background: #EED28D;">Approvals<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #17193A; color: #EED28D">6</span></a>
+<a href="SiteAdminRegistrations.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Registrations<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">12</span></a>
+<a href="SiteAdminPayments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Payments<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">5</span></a>
+<a href="SiteAdminStudents.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Students</a>
+<a href="SiteAdminCourseContent.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Courses &amp; content</a>
+<a href="SiteAdminPracticalSlots.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Practical slots</a>
+<a href="SiteAdminAssignments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Assignments</a>
+<a href="SiteAdminRecordings.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Recordings</a>
+<a href="SiteAdminInstallments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Installment plans</a>
+<a href="SiteAdminStaff.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Staff accounts</a>
+<a href="SiteAdminAttendance.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">Attendance</a>
+<a href="SiteGateScanner.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; color: #C9CAE3;">QR gate scanner</a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap"><div><h1 class="serif" style="margin: 0; font-size: 40px">Approvals</h1><div style="font-size: 14px; color: #555874; margin-top: 4px">Staff changes wait here. Nothing goes live, changes or is deleted until you approve it.</div></div><span style="font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 99px; background: #17193A; color: #FFFFFF">{{ pendingText }}</span></div>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 6px 0">
+<sc-for list="{{ items }}" as="r" hint-placeholder-count="6">
+<div style="display: flex; gap: 16px; align-items: center; padding: 16px 22px; border-bottom: 1px solid #ECECF6; flex-wrap: wrap">
+<span style="{{ r.tag }}">{{ r.type }}</span>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; font-weight: 700">{{ r.title }}</span><span style="font-size: 13px; color: #555874">{{ r.detail }}</span><span style="font-size: 12px; color: #555874">Requested by <b style="color: #17193A">{{ r.by }}</b> · {{ r.when }}</span></div>
+<sc-if value="{{ r.pending }}" hint-placeholder-val="{{ true }}"><span style="display: flex; gap: 8px"><button type="button" onClick="{{ r.reject }}" style="height: 40px; padding: 0 16px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; color: #991B1B; font-size: 13px; font-weight: 600; cursor: pointer">Reject</button><button type="button" onClick="{{ r.approve }}" style="height: 40px; padding: 0 18px; border-radius: 99px; border: none; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; cursor: pointer">Approve</button></span></sc-if>
+<sc-if value="{{ r.done }}" hint-placeholder-val="{{ false }}"><span style="{{ r.doneStyle }}">{{ r.doneText }}</span></sc-if>
+</div>
+</sc-for>
+</section>
+<div style="font-size: 13px; color: #555874">Every approval and rejection is saved in the activity log with your name and the time. The staff member is notified either way.</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { st: {} }; }
+  renderVals() {
+    const st = this.state.st;
+    const list = [
+      { id: 1, type: 'Recording', title: 'Upload recording — Online class 15 Dec', detail: 'Trading Gemmology · Batch 38 · remove after 7 days · watch only', by: 'Nimal · Lecturer', when: '10 min ago' },
+      { id: 2, type: 'Practicals', title: 'Add 2 practical slots — Topic 10', detail: 'Mon 21 Dec 9:00 (70 seats) · Wed 23 Dec 2:00 (30 seats)', by: 'Nimal · Lecturer', when: '25 min ago' },
+      { id: 3, type: 'Results', title: 'Publish marks — Assignment 1', detail: '61 students · Trading Gemmology · Batch 38', by: 'Nimal · Lecturer', when: '1 h ago' },
+      { id: 4, type: 'Attendance', title: 'Change attendance — CAGS-1877', detail: 'Topic 8 · Absent → Present · "QR phone battery dead, signed register"', by: 'Sanduni · Office', when: '2 h ago' },
+      { id: 5, type: 'Student', title: 'Create profile & send credentials — REG-2026-0418', detail: 'Kavindi Fernando · NIC 200012345678 · NIC check passed', by: 'Sanduni · Office', when: '3 h ago' },
+      { id: 6, type: 'Delete', title: 'Delete study material — Lesson 2.pdf', detail: 'Trading Gemmology · Batch 38 · reason: replaced by new version', by: 'Nimal · Lecturer', when: 'Yesterday' }
+    ];
+    const items = list.map((r) => {
+      const s = st[r.id];
+      return { ...r, pending: !s, done: !!s,
+        tag: 'font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 99px; min-width: 84px; text-align: center; ' + (r.type === 'Delete' ? 'background: #FEE2E2; color: #991B1B;' : 'background: #E6E7F8; color: #1523A2;'),
+        doneText: s === 'ok' ? 'Approved · live now' : 'Rejected · staff notified',
+        doneStyle: 'font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 99px; ' + (s === 'ok' ? 'background: #DDF3E8; color: #146C43;' : 'background: #F2F1FB; color: #3B3E5E;'),
+        approve: () => this.setState({ st: { ...this.state.st, [r.id]: 'ok' } }),
+        reject: () => this.setState({ st: { ...this.state.st, [r.id]: 'no' } }) };
+    });
+    const left = list.length - Object.keys(st).length;
+    return { items, pendingText: left + ' waiting' };
+  }
+}
+
+</script>
+</body>
+</html>

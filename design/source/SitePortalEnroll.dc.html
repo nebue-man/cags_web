@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Course register and pay</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#F2F1FB}
+a{color:#1523A2}a:hover{color:#0E1880}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+summary::-webkit-details-marker{display:none}
+input,select,button,textarea{font-family:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{border-bottom:1px solid #ECECF6;padding:12px 16px;text-align:left;vertical-align:middle}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+</style>
+</helmet>
+<div style="min-height: 1050px; background: #F2F1FB; color: #17193A">
+<header style="background: #17193A">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="SiteHome2.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EED28D" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg><span style="font-weight: 700; font-size: 18px; letter-spacing: 0.04em">CAGS</span><span style="font-size: 13px; color: #EED28D">Hub</span></a>
+<div style="display: flex; align-items: center; gap: 14px"><a href="SiteHome2.dc.html" style="color: #C9CAE3; font-size: 14px; text-decoration: none; padding: 12px 4px">Website</a><a href="SiteHubNotifications.dc.html" aria-label="Notifications, 4 unread" style="position: relative; width: 44px; height: 44px; box-sizing: border-box; border-radius: 99px; border: 1px solid #4A4D7A; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"></path><path d="M10 20a2 2 0 0 0 4 0"></path></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border-radius: 99px; background: #EED28D; color: #17193A; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span></a><details style="position: relative"><summary aria-label="Account menu" style="list-style: none; cursor: pointer; width: 44px; height: 44px; border-radius: 99px; background: #EED28D; color: #17193A; font-weight: 700; display: flex; align-items: center; justify-content: center">KF</summary>
+<div style="position: absolute; right: 0; top: 54px; z-index: 20; width: 250px; background: #FFFFFF; color: #17193A; border-radius: 16px; box-shadow: 0 20px 50px rgba(23,25,58,0.25); padding: 8px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 10px 12px 12px; border-bottom: 1px solid #ECECF6; margin-bottom: 4px"><div style="font-weight: 700">Kavindi Fernando</div><div style="font-size: 13px; color: #555874">CAGS-0142 · kavindi@example.com</div></div>
+<a href="SiteHubAccount.dc.html" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #17193A; text-decoration: none">Edit profile</a>
+<a href="SiteHubAccount.dc.html#password" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #17193A; text-decoration: none">Change password</a>
+<a href="SiteHubAccount.dc.html#alerts" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #17193A; text-decoration: none">Notification settings</a>
+<a href="SiteLogin.dc.html" style="height: 42px; padding: 0 12px; border-radius: 10px; display: flex; align-items: center; font-size: 14px; color: #991B1B; text-decoration: none; border-top: 1px solid #ECECF6; margin-top: 4px">Log out</a>
+</div>
+</details></div>
+</div>
+</header>
+<div style="max-width: 1280px; margin: 0 auto; padding: 28px 32px 64px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+<aside style="flex: 1 1 240px; max-width: 280px; display: flex; flex-direction: column; gap: 16px">
+<nav style="background: #FFFFFF; border-radius: 22px; padding: 14px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 8px 12px 14px; border-bottom: 1px solid #ECECF6; margin-bottom: 8px"><div style="font-weight: 700">Kavindi Fernando</div><div style="font-size: 13px; color: #555874">Student ID <b style="color: #1523A2">CAGS-0142</b></div></div>
+<a href="SiteProfile.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Dashboard</a>
+<a href="SitePortalCourses.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 700; background: #E6E7F8; color: #1523A2;">Courses</a>
+<a href="SiteEnrolledCourse.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">My classes</a>
+<a href="SiteHubAttendance.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Attendance</a>
+<a href="SiteHubResults.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Results &amp; reports</a>
+<a href="SiteHubPayments.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Payments</a>
+<a href="SiteHubNotifications.dc.html" style="height: 44px; padding: 0 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: none; font-weight: 500; color: #3B3E5E;">Notifications<span style="margin-left: auto; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: #EED28D; color: #17193A">4</span></a>
+</nav>
+<section aria-label="My attendance QR" style="background: #FFFFFF; border-radius: 22px; padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #1523A2">MY ATTENDANCE QR</div>
+<div style="padding: 8px; border-radius: 14px; border: 1px solid #ECECF6; line-height: 0"><svg width="132" height="132" viewBox="-2 -2 29 29" role="img" aria-label="Attendance QR code for CAGS-0142" shape-rendering="crispEdges"><rect x="-2" y="-2" width="29" height="29" fill="#FFFFFF"></rect><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM12 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM15 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM24 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM8 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM0 12h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM0 13h1v1h-1zM2 13h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM23 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM11 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM22 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM13 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1z" fill="#17193A"></path></svg></div>
+<div style="font-size: 12px; color: #555874; line-height: 1.5">Show this at the class gate</div>
+<a href="#" style="width: 100%; height: 40px; box-sizing: border-box; border-radius: 99px; background: #1523A2; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; text-decoration: none">Download QR</a>
+</section>
+</aside>
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="font-size: 14px; color: #555874"><a href="SitePortalCourses.dc.html">Courses</a> / Geuda Heat Treatment</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+<div style="flex: 999 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<section style="background: #17193A; color: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h1 class="serif" style="margin: 0; font-size: 44px; line-height: 1">Geuda Heat Treatment</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9CAE3">An immersive, hands-on programme in traditional Geuda heat treatment methods.</p>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 99px; background: #262950">6 days</span><span style="font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 99px; background: #262950">9.00 AM – 4.00 PM</span><span style="font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 99px; background: #262950">Physical · Malabe</span></div>
+</section>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 17px">What's included</h2>
+<ul style="margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.9; color: #3B3E5E"><li>Class timetable and lecture times in your Hub</li><li>Study materials to download</li><li>Online class links for any virtual sessions</li><li>Attendance tracking and a CAGS certificate on completion</li></ul>
+</section>
+<section style="background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 17px">How enrollment works</h2>
+<div style="font-size: 14px; line-height: 1.7; color: #3B3E5E">1. Choose a batch and pay here. 2. The office checks your payment. 3. You're enrolled — the course moves to <b>Enrolled</b> and you get an email.</div>
+</section>
+</div>
+<aside style="flex: 1 1 300px; background: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 20px 50px rgba(23,25,58,0.08)">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<div><div style="font-size: 13px; color: #555874">Course fee</div><div style="font-size: 28px; font-weight: 700">LKR [Fee]</div><div style="font-size: 13px; color: #555874">or pay in installments</div></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Batch<select style="height: 46px; border-radius: 12px; border: 1px solid #D5D5EA; padding: 0 12px; font-size: 14px; background: #FFFFFF"><option>Batch [no] · starts [date]</option><option>Batch [no] · starts [date]</option></select></label>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; font-weight: 600">Payment plan</div>
+<sc-for list="{{ plans }}" as="m" hint-placeholder-count="2">
+<button type="button" onClick="{{ m.pick }}" style="{{ m.style }}"><span style="{{ m.dot }}"></span><span style="display: flex; flex-direction: column; text-align: left"><span style="font-size: 14px; font-weight: 600">{{ m.label }}</span><span style="font-size: 12px; color: #555874">{{ m.note }}</span></span></button>
+</sc-for>
+</div>
+<sc-if value="{{ isInst }}" hint-placeholder-val="{{ false }}">
+<div style="background: #F2F1FB; border-radius: 14px; padding: 12px 14px; font-size: 13px; line-height: 1.8; color: #3B3E5E"><b>Today:</b> advance 40% · LKR [amount]<br>Installment 1 · 20% · due [date]<br>Installment 2 · 20% · due [date]<br>Installment 3 · 20% · due [date]</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; font-weight: 600">Payment method</div>
+<sc-for list="{{ methods }}" as="m" hint-placeholder-count="3">
+<button type="button" onClick="{{ m.pick }}" style="{{ m.style }}"><span style="{{ m.dot }}"></span><span style="display: flex; flex-direction: column; text-align: left"><span style="font-size: 14px; font-weight: 600">{{ m.label }}</span><span style="font-size: 12px; color: #555874">{{ m.note }}</span></span></button>
+</sc-for>
+</div>
+<sc-if value="{{ isSlip }}" hint-placeholder-val="{{ false }}">
+<div style="border: 1.5px dashed #B8B9D6; border-radius: 14px; padding: 16px; text-align: center; font-size: 13px; color: #555874">Bank: [Bank name] · Acc: [Account no.]<br><button type="button" style="margin-top: 10px; height: 40px; padding: 0 16px; border-radius: 99px; border: 1px solid #D5D5EA; background: #FFFFFF; font-size: 13px; font-weight: 600; cursor: pointer">Upload payment slip</button></div>
+</sc-if>
+<button type="button" onClick="{{ send }}" style="height: 52px; border: none; border-radius: 99px; background: #1523A2; color: #FFFFFF; font-size: 16px; font-weight: 700; cursor: pointer">{{ cta }}</button>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div style="width: 56px; height: 56px; border-radius: 99px; background: #FBF3DC; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9A7A22" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div>
+<h2 class="serif" style="margin: 0; font-size: 32px">Registration submitted</h2>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #3B3E5E">The office is checking your payment. Once confirmed, Geuda Heat Treatment moves to <b>Enrolled</b> and you'll get an email.</p>
+<a href="SitePortalCourses.dc.html" style="height: 46px; border-radius: 99px; border: 1px solid #D5D5EA; color: #17193A; font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: center; text-decoration: none">Back to courses</a>
+</sc-if>
+</aside>
+</div>
+
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1050}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { method: 'card', plan: 'inst', sent: false }; }
+  renderVals() {
+    const { method, plan, sent } = this.state;
+    const opt = (cur, id, label, note, key) => ({ label, note,
+      style: 'width: 100%; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; cursor: pointer; background: #FFFFFF; color: #17193A; ' + (cur === id ? 'border: 2px solid #1523A2;' : 'border: 1px solid #D5D5EA;'),
+      dot: 'width: 18px; height: 18px; flex-shrink: 0; border-radius: 99px; box-sizing: border-box; ' + (cur === id ? 'border: 6px solid #1523A2;' : 'border: 1.5px solid #B8B9D6;'),
+      pick: () => this.setState({ [key]: id }) });
+    const plans = [opt(plan, 'full', 'Pay in full', 'One payment', 'plan'), opt(plan, 'inst', 'Advance + installments', '40% now, then 3 monthly payments', 'plan')];
+    const methods = [opt(method, 'card', 'Pay online by card', 'Instant — office confirms quickly', 'method'), opt(method, 'slip', 'Bank transfer', 'Upload your payment slip', 'method'), opt(method, 'office', 'Pay at the office', 'Malabe campus, then office confirms', 'method')];
+    return { plans, methods, isInst: plan === 'inst', isSlip: method === 'slip', sent, notSent: !sent,
+      cta: plan === 'inst' ? 'Pay advance & register' : (method === 'card' ? 'Register & pay now' : 'Register for course'),
+      send: () => this.setState({ sent: true }) };
+  }
+}
+
+</script>
+</body>
+</html>
