@@ -19,7 +19,15 @@ const nav: NavItem[] = [
 
 export default function AdminLayout({ children }: LayoutProps<"/admin">) {
   return (
-    <PanelShell panelName="Admin panel" nav={nav}>
+    <PanelShell
+      panelName="Admin panel"
+      nav={nav}
+      footer={
+        <>
+          Signed in as <b className="text-white">Admin</b>.
+        </>
+      }
+    >
       {children}
     </PanelShell>
   );

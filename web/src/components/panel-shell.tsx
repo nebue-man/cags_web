@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { GemLogo } from "./gem-logo";
+import { LogoutButton } from "./logout-button";
 import { NavLink, type NavItem } from "./nav-link";
 
 /** Navy-sidebar shell shared by the admin and staff panels. */
@@ -30,6 +31,10 @@ export function PanelShell({
         {nav.map((item) => (
           <NavLink key={item.href} item={item} dark />
         ))}
+        <LogoutButton
+          to="/staff/login"
+          className="flex h-11 cursor-pointer items-center rounded-xl border-none bg-transparent px-3.5 text-left text-sm font-medium text-mist hover:text-white"
+        />
         {footer && (
           <div className="mt-auto rounded-xl bg-navy-2 p-3 text-xs leading-normal text-mist">{footer}</div>
         )}

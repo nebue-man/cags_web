@@ -10,7 +10,7 @@ Rebuild of **cagsnet.com** for the **Ceylon Academy of Gemmological Science (CAG
 
 Built by Clickx Studio.
 
-So far the work is **UI only**. The HTML prototypes in `site/` and `design/` are the visual spec, and `web/` is the Next.js app with every screen ported as React pages over typed sample data. There is no backend, database, auth, email or payments yet. The next phase is building those into `web/`.
+So far the work is **UI only**. The HTML prototypes in `site/` and `design/` are the visual spec, and `web/` is the Next.js app with every screen ported as React pages over typed sample data. There is no backend, database, email or payments yet. Sign-in is a demo with three fixed test accounts (`web/src/lib/auth/`, `web/src/proxy.ts`), hosted on Vercel. The next phase is building the real backend into `web/`.
 
 ## Key docs
 - `GLOSSARY.md` (repo root): the domain language. Use these terms in code and copy, and avoid the words it lists under _Avoid_.

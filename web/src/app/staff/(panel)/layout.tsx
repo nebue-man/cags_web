@@ -6,7 +6,6 @@ const nav: NavItem[] = [
   { href: "/gate", label: "QR gate scanner" },
   { href: "/staff/submit", label: "Submit for approval" },
   { href: "/staff/requests", label: "My requests", badge: "3" },
-  { href: "/staff/login", label: "Log out" },
 ];
 
 export default function StaffPanelLayout({ children }: { children: React.ReactNode }) {

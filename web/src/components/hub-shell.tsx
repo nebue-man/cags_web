@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import { GemLogo } from "./gem-logo";
+import { LogoutButton } from "./logout-button";
 import { NavLink, type NavItem } from "./nav-link";
 import { buttonClass } from "./ui";
 import { currentStudent, enrolledCourse, unreadNotificationCount } from "@/lib/sample-data/hub";
@@ -70,9 +71,10 @@ export function HubShell({ children }: { children: ReactNode }) {
                 <Link href="/hub/account" className={menuLink}>Edit profile</Link>
                 <Link href="/hub/account#password" className={menuLink}>Change password</Link>
                 <Link href="/hub/account#alerts" className={menuLink}>Notification settings</Link>
-                <Link href="/login" className={`${menuLink} mt-1 border-t border-line-soft text-bad hover:text-bad`}>
-                  Log out
-                </Link>
+                <LogoutButton
+                  to="/login"
+                  className={`${menuLink} mt-1 w-full cursor-pointer border-x-0 border-b-0 border-t border-solid border-line-soft bg-transparent text-left text-bad hover:text-bad`}
+                />
               </div>
             </details>
           </div>
