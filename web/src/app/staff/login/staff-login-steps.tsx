@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useActionState, useRef } from "react";
+import { useActionState, useRef, useState } from "react";
 import { authInput, authLabel } from "@/components/auth-shell";
 import { Button } from "@/components/ui";
 import { staffSignIn, type FormState } from "@/lib/auth/actions";
@@ -16,11 +17,18 @@ export function StaffLoginSteps() {
   const step2 = state.needsCode === true;
   // Keep what was typed in step 1: the form resets after each action.
   const creds = useRef({ email: "", password: "" });
+  // A student who lands here types their CAGS ID: point them to CAGS Hub.
+  const [isStudentId, setIsStudentId] = useState(false);
 
   return (
     <form
       action={(form) => {
         if (!step2) {
+          if (STUDENT_ID.test(String(form.get("email") ?? ""))) {
+            setIsStudentId(true);
+            return;
+          }
+          setIsStudentId(false);
           creds.current = { email: String(form.get("email") ?? ""), password: String(form.get("password") ?? "") };
         } else {
           form.set("email", creds.current.email);
@@ -35,12 +43,29 @@ export function StaffLoginSteps() {
         <>
           <div>
             <h2 className="m-0 font-serif text-[44px] font-normal leading-tight">Staff &amp; admin log in</h2>
-            <p className="mt-2 mb-0 text-[15px] text-muted">Students log in through CAGS Hub instead.</p>
+            <p className="mt-2 mb-0 text-[15px] text-muted">
+              Students log in through{" "}
+              <Link href="/login" className="font-bold">
+                CAGS Hub
+              </Link>{" "}
+              instead.
+            </p>
           </div>
           <div className="flex flex-col gap-4">
             <label className={authLabel}>
               Work email
-              <input type="email" name="email" required placeholder="name@cagsnet.com" autoComplete="username" className={authInput} />
+              <input
+                type="text"
+                inputMode="email"
+                name="email"
+                required
+                placeholder="name@cagsnet.com"
+                autoComplete="username"
+                autoCapitalize="none"
+                spellCheck={false}
+                onChange={() => isStudentId && setIsStudentId(false)}
+                className={authInput}
+              />
             </label>
             <label className={authLabel}>
               Password
@@ -69,7 +94,16 @@ export function StaffLoginSteps() {
           </label>
         </>
       )}
-      {state.error && (
+      {isStudentId && (
+        <p role="alert" className="m-0 rounded-xl bg-info-bg px-3.5 py-2.5 text-sm text-info">
+          That looks like a student ID. Students log in on the{" "}
+          <Link href="/login" className="font-bold underline">
+            CAGS Hub log in
+          </Link>{" "}
+          page.
+        </p>
+      )}
+      {!isStudentId && state.error && (
         <p role="alert" className="m-0 rounded-xl bg-bad-bg px-3.5 py-2.5 text-sm text-bad">
           {state.error}
         </p>
@@ -80,3 +114,6 @@ export function StaffLoginSteps() {
     </form>
   );
 }
+
+/** A CAGS student ID such as CAGS-0142 (also cags0142, or just the digits). */
+const STUDENT_ID = /^\s*(cags[\s-]?)?\d{1,6}\s*$/i;
