@@ -50,7 +50,7 @@ export function SiteMenu({ links }: { links: ReadonlyArray<readonly [href: strin
           aria-label="Main"
           className="absolute inset-x-0 top-full border-b border-[#E6EAF0] bg-white shadow-[0_18px_40px_rgba(15,26,43,0.12)]"
         >
-          <div className="mx-auto flex w-full max-w-[1200px] flex-col px-5 py-2 sm:px-8">
+          <div className="mx-auto flex w-full max-w-[1264px] flex-col px-5 py-2 sm:px-8">
             {links.map(([href, label]) => (
               <a
                 key={href}

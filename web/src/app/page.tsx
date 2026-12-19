@@ -10,18 +10,22 @@ export const metadata: Metadata = {
     "Hands-on gemmology courses in Malabe, Sri Lanka, taught by industry professionals — from your first loupe to trading with confidence.",
 };
 
-/* Public site palette (cags.lk style), kept local to this page. */
-const wrap = "mx-auto w-full max-w-[1200px] px-5 sm:px-8";
-const eyebrow = "text-[13px] font-semibold tracking-[0.14em] text-site-accent-dark";
-const h2 = "m-0 font-display text-[32px] font-semibold leading-tight text-site-navy sm:text-[40px] lg:text-[44px]";
-const h3 = "m-0 font-display text-[22px] font-semibold leading-snug text-site-navy";
-/** Auto-fit columns whose minimum shrinks to the screen, so a narrow phone never scrolls sideways. */
-const cols = (min: number) => `grid grid-cols-[repeat(auto-fit,minmax(min(100%,${min}px),1fr))]`;
-/** Section spacing: tighter on phones. */
-const gapTop = "pt-16 sm:pt-[100px]";
-const band = "mt-16 py-16 sm:mt-[100px] sm:py-24";
-const btn = "flex h-[52px] items-center justify-center gap-2.5 rounded-full px-7 font-semibold";
-const photo = "flex items-center justify-center bg-[#E9EEF5] text-[13px] text-[#5B6B80]";
+/*
+ * Public site (cags.lk style), kept local to this page.
+ * Seven bands on alternating grounds: hero, about, courses, the lab,
+ * graduates, blog and FAQs, contact. Each answers one question, kept short
+ * so a phone reaches the contact form in a few swipes.
+ */
+const wrap = "mx-auto w-full max-w-[1264px] px-5 sm:px-8";
+const band = "py-[68px] lg:py-[112px]";
+const h2 = "m-0 font-display text-[30px] font-semibold leading-tight text-site-navy sm:text-[38px] lg:text-[42px]";
+const h3 = "m-0 font-display text-xl font-semibold leading-snug text-site-navy";
+const muted = "text-[#5B6B80]";
+const body = "m-0 text-base leading-[1.75] text-[#3A4A5E]";
+const photo = "flex items-center justify-center bg-[#E9EEF5] text-center text-[13px] text-[#5B6B80]";
+const photoDark = "flex items-center justify-center bg-[#1B2C44] text-center text-[13px] text-[#9FB1C9]";
+const btn =
+  "flex h-[52px] items-center justify-center gap-2.5 rounded-full px-7 font-semibold transition-colors duration-200";
 const WHATSAPP = "https://wa.me/94777572970";
 
 const stats = [
@@ -65,252 +69,15 @@ export default function HomePage() {
   return (
     <div id="top" className="bg-white font-body text-site-ink [&_a]:no-underline">
       <Header />
-      <Hero />
-
-      <div className={`${wrap} relative -mt-14`}>
-        <div className="grid grid-cols-2 gap-y-4 rounded-[10px] bg-site-navy px-3 py-[26px] text-white shadow-[0_24px_60px_rgba(15,26,43,0.25)] lg:grid-cols-4">
-          {stats.map(([n, l]) => (
-            <div key={l} className="p-1.5 text-center">
-              <div className="font-display text-[30px] font-semibold sm:text-[40px]">{n}</div>
-              <div className="text-sm text-[#B9C6D8]">{l}</div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <section id="about" className={`${wrap} flex flex-wrap items-center gap-14 pt-20 sm:pt-[110px]`}>
-        <div className="relative flex-[1_1_min(100%,420px)]">
-          <div className={`${photo} aspect-[5/4] w-full rounded-[10px] text-sm`}>Founder photo · speaking at the academy</div>
-          <div className="absolute right-3 -bottom-6 rounded-[10px] sm:-right-4 bg-site-accent-dark px-[22px] py-[18px] text-white">
-            <div className="font-display text-[34px] font-semibold">20+</div>
-            <div className="text-[13px]">years in the gem trade</div>
-          </div>
-        </div>
-        <div className="flex flex-[1_1_min(100%,420px)] flex-col gap-4">
-          <div className={eyebrow}>ABOUT CAGS</div>
-          <h2 className={h2}>Taught by someone who trades gems for a living</h2>
-          <div>
-            <div className="text-lg font-semibold">Mr. Umesh Wariyapperuma</div>
-            <div className="mt-1 text-sm text-[#5B6B80]">FGG · FEEG · FGA · MBA</div>
-          </div>
-          <p className="m-0 text-base leading-[1.8] text-[#3A4A5E]">
-            Qualified in Sri Lanka, Germany and across Europe, he has spent two decades testing, trading and teaching
-            gemstones — and built CAGS to pass that practical knowledge on.
-          </p>
-          <p className="m-0 text-base leading-[1.8] text-[#3A4A5E]">
-            The Ceylon Academy of Gemmological Science trains beginners and professionals at its Malabe campus and online,
-            with a lab of real reference stones and lecturers who work in the trade.
-          </p>
-        </div>
-      </section>
-
-      <section id="courses" className={`${band} bg-[#F4F7FB]`}>
-        <div className={`${wrap} flex flex-col gap-9`}>
-          <div className="flex flex-col gap-2.5">
-            <div className={eyebrow}>PROGRAMMES</div>
-            <h2 className={h2}>Choose your course</h2>
-            <p className="m-0 text-base text-[#5B6B80]">
-              Open a card for details. You enroll and pay in the CAGS Hub with one student ID for every course.
-            </p>
-          </div>
-          <div className={`${cols(320)} items-start gap-[22px]`}>
-            {courses.map((c) => (
-              <article key={c.slug} className="flex flex-col overflow-hidden rounded-[10px] bg-white shadow-[0_10px_30px_rgba(15,26,43,0.06)]">
-                <div className={`${photo} aspect-[16/10]`}>Course photo</div>
-                <div className="flex flex-1 flex-col gap-2.5 p-[22px]">
-                  <div className="flex items-start justify-between gap-2">
-                    <h3 className={h3}>{c.name}</h3>
-                    {c.popular && (
-                      <span className="rounded-full bg-[#EAF4FF] px-[9px] py-1 text-[11px] font-semibold whitespace-nowrap text-site-accent-dark">
-                        Most popular
-                      </span>
-                    )}
-                  </div>
-                  <div className="text-sm leading-[1.85] text-[#5B6B80]">
-                    {[c.length, c.hours, c.mode].filter(Boolean).join(" · ")}
-                    {c.hasPracticalTopics && (
-                      <>
-                        <br />+ 12 practical sessions booked online
-                      </>
-                    )}
-                    <br />
-                    Next intake <b className="text-site-ink">{c.nextIntake}</b>
-                  </div>
-                  <details className="group mt-auto border-t border-[#E6EAF0] pt-3">
-                    <summary className="flex cursor-pointer list-none justify-between text-sm font-semibold text-site-accent-dark">
-                      Course details <span aria-hidden="true" className="group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <div className="flex flex-col gap-2.5 pt-2.5">
-                      <p className="m-0 text-sm leading-[1.7] text-[#3A4A5E]">{c.summary}</p>
-                      <div className="text-sm">
-                        <b>Fee:</b> LKR [Fee] · installments available
-                      </div>
-                      <Link
-                        href="/login"
-                        className="flex h-[42px] items-center justify-center rounded-full bg-site-navy text-sm font-semibold text-white hover:text-white"
-                      >
-                        Enroll via CAGS Hub
-                      </Link>
-                    </div>
-                  </details>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className={`${wrap} flex flex-col gap-9 ${gapTop}`}>
-        <div className="flex flex-col gap-2.5">
-          <div className={eyebrow}>WHY CAGS</div>
-          <h2 className={h2}>What you walk away with</h2>
-        </div>
-        <div className={`${cols(240)} gap-[22px]`}>
-          {outcomes.map((o) => (
-            <div key={o.title} className="flex flex-col gap-3 rounded-[10px] border border-[#E6EAF0] p-7">
-              <span className="flex size-[52px] items-center justify-center rounded-[10px] bg-[#EAF4FF]">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0066CC" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  {o.icon}
-                </svg>
-              </span>
-              <h3 className={h3}>{o.title}</h3>
-              <p className="m-0 text-sm leading-[1.7] text-[#5B6B80]">{o.body}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section id="watch" className={`${band} bg-site-ink text-white`}>
-        <div className={`${wrap} flex flex-col gap-[34px]`}>
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div className="flex flex-col gap-2.5">
-              <div className={`${eyebrow} text-[#7CC0FF]`}>INSIDE THE LAB</div>
-              <h2 className={`${h2} text-white`}>See how we teach</h2>
-            </div>
-            <a href="#" className="font-semibold text-white hover:text-white">
-              More on YouTube →
-            </a>
-          </div>
-          <div className="flex flex-wrap gap-[22px]">
-            <VideoTile big label="A day at CAGS · academy tour" sub="[video length]" aria="Play academy tour video" className="flex-[2_1_min(100%,520px)]" />
-            <div className="flex flex-[1_1_min(100%,300px)] flex-col gap-[22px]">
-              <VideoTile label="Lapidary in action" aria="Play lapidary video" />
-              <VideoTile label="Student story" aria="Play student story video" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="facilities" className={`${wrap} flex flex-col gap-[30px] ${gapTop}`}>
-        <div className="flex flex-col gap-2.5">
-          <div className={eyebrow}>FACILITIES</div>
-          <h2 className={h2}>A working gem lab, not a classroom</h2>
-        </div>
-        <div className={`${cols(260)} gap-[22px]`}>
-          {facilities.map(([img, title, body]) => (
-            <figure key={title} className="m-0 flex flex-col gap-3">
-              <div className={`${photo} aspect-[4/3] rounded-[10px]`}>{img}</div>
-              <figcaption>
-                <h3 className={h3}>{title}</h3>
-                <div className="mt-1 text-sm text-[#5B6B80]">{body}</div>
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-      </section>
-
-      <section className={`${band} bg-[#F4F7FB]`}>
-        <div className={`${wrap} flex flex-col gap-[34px]`}>
-          <div className="flex flex-col gap-2.5">
-            <div className={eyebrow}>STUDENT STORIES</div>
-            <h2 className={h2}>Heard from our graduates</h2>
-          </div>
-          <div className={`${cols(300)} gap-[22px]`}>
-            {[1, 2, 3].map((n) => (
-              <figure key={n} className="m-0 flex flex-col gap-[18px] rounded-[10px] bg-white p-7">
-                <div aria-hidden="true" className="font-display text-[56px] leading-[0.6] text-site-accent">
-                  &ldquo;
-                </div>
-                <blockquote className="m-0 text-[15px] leading-[1.75] text-[#3A4A5E]">
-                  [Testimonial in the student&apos;s own words]
-                </blockquote>
-                <figcaption className="flex items-center gap-3">
-                  <span className={`${photo} size-12 rounded-full text-[10px]`}>Photo</span>
-                  <span>
-                    <b>[Student name]</b>
-                    <br />
-                    <span className="text-[13px] text-[#5B6B80]">[Role · course]</span>
-                  </span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className={`${wrap} flex flex-wrap items-start gap-12 ${gapTop}`}>
-        <div className="flex flex-[1_1_min(100%,460px)] flex-col gap-6">
-          <div className="flex flex-col gap-2.5">
-            <div className={eyebrow}>CAGS INSIGHTS</div>
-            <h2 className={h2}>From the blog</h2>
-          </div>
-          {posts.map((p) => (
-            <a key={p} href="#" className="flex gap-4 text-site-ink hover:text-site-ink">
-              <span className={`${photo} aspect-[4/3] w-[104px] shrink-0 rounded-lg text-xs sm:w-[140px]`}>Post image</span>
-              <span className="flex flex-col gap-1.5">
-                <span className="text-xs text-[#5B6B80]">[Date]</span>
-                <b className="font-display text-lg leading-snug font-semibold text-site-navy">{p}</b>
-                <span className="text-[13px] font-semibold text-site-accent-dark">Read more →</span>
-              </span>
-            </a>
-          ))}
-        </div>
-        <div className="flex flex-[1_1_min(100%,420px)] flex-col gap-4">
-          <div className="flex flex-col gap-2.5">
-            <div id="faqs" className={eyebrow}>
-              FAQS
-            </div>
-            <h2 className={h2}>Good to know</h2>
-          </div>
-          {faqs.map(([q, a], i) => (
-            <details key={q} open={i === 0} className="group border-b border-[#E6EAF0] py-4">
-              <summary className="flex cursor-pointer list-none justify-between gap-4 text-base font-semibold">
-                {q}
-                <span aria-hidden="true" className="text-site-accent-dark">
-                  <span className="group-open:hidden">+</span>
-                  <span className="hidden group-open:inline">–</span>
-                </span>
-              </summary>
-              <p className="mt-2.5 mb-0 text-sm leading-[1.7] text-[#5B6B80]">{a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-
-      <Contact />
-
-      <section className={`${wrap} py-16 sm:py-[100px]`}>
-        <div className="flex flex-wrap overflow-hidden rounded-xl bg-site-navy text-white">
-          <div className="flex flex-[1_1_min(100%,460px)] flex-col gap-4 p-7 sm:p-14">
-            <h2 className={`${h2} text-white`}>Ready to begin?</h2>
-            <p className="m-0 text-base leading-[1.7] text-[#B9C6D8]">
-              Register once and get your student ID by email. Then enroll, pay and book practicals in the CAGS Hub.
-            </p>
-            <div className="mt-2 flex flex-wrap gap-3">
-              <Link href="/register" className={`${btn} bg-white text-site-navy hover:text-site-navy`}>
-                Register now
-              </Link>
-              <a href={WHATSAPP} className={`${btn} border border-white/50 text-white hover:text-white`}>
-                Chat on WhatsApp
-              </a>
-            </div>
-          </div>
-          <div className="flex min-h-[220px] flex-[1_1_min(100%,360px)] items-center sm:min-h-[300px] justify-center bg-[#1B2C44] text-[13px] text-[#8FA3BF]">
-            Gem expert photo
-          </div>
-        </div>
-      </section>
-
+      <main>
+        <Hero />
+        <About />
+        <Courses />
+        <Lab />
+        <Graduates />
+        <BlogAndFaqs />
+        <Contact />
+      </main>
       <Footer />
     </div>
   );
@@ -325,6 +92,14 @@ function GemMark({ stroke }: { stroke: string }) {
   );
 }
 
+function PlayIcon({ size = 12 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 4v16l13-8z" fill="#172E4A" />
+    </svg>
+  );
+}
+
 function Header() {
   return (
     <header className="relative z-[2] border-b border-[#E6EAF0] bg-white">
@@ -335,17 +110,16 @@ function Header() {
           </span>
           <span className="flex flex-col leading-[1.15]">
             <span className="font-display text-[22px] font-bold">CAGS</span>
-            <span className="hidden text-[11px] tracking-[0.06em] text-[#5B6B80] sm:block">
-              CEYLON ACADEMY OF GEMMOLOGICAL SCIENCE
-            </span>
+            <span className="hidden text-xs text-[#5B6B80] sm:block">Ceylon Academy of Gemmological Science</span>
           </span>
         </a>
-        <nav aria-label="Main" className="mr-4 hidden gap-8 text-[15px] font-medium lg:flex">
+        <nav aria-label="Main" className="mr-4 hidden gap-8 text-base font-medium lg:flex">
           {nav.map(([href, label], i) => (
             <a
               key={href}
               href={href}
-              className={`text-site-navy hover:text-site-accent-dark ${i === 0 ? "border-b-2 border-site-accent pb-1" : ""}`}
+              aria-current={i === 0 ? "page" : undefined}
+              className={`text-site-navy transition-colors hover:text-site-accent-dark ${i === 0 ? "border-b-2 border-site-accent pb-1" : ""}`}
             >
               {label}
             </a>
@@ -353,7 +127,7 @@ function Header() {
         </nav>
         <Link
           href="/login"
-          className="flex h-11 shrink-0 items-center gap-2 rounded-full bg-site-navy px-4 text-sm font-semibold whitespace-nowrap text-white hover:text-white sm:h-[46px] sm:px-6"
+          className="flex h-11 shrink-0 items-center gap-2 rounded-full bg-site-navy px-4 text-sm font-semibold whitespace-nowrap text-white transition-colors hover:bg-[#0F1A2B] hover:text-white sm:h-[46px] sm:px-6"
         >
           CAGS Hub
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="hidden sm:block">
@@ -366,199 +140,433 @@ function Header() {
   );
 }
 
+/* What CAGS is and where to go next, with the proof (stats) in the same block. */
 function Hero() {
   return (
-    <section className="relative flex min-h-[560px] items-center sm:min-h-[640px] overflow-hidden bg-site-ink text-white">
-      {/* Placeholder for the muted, looping hero video. */}
-      <div className="absolute inset-0 hidden items-start justify-end bg-[#1B2C44] p-6 text-[13px] text-[#8FA3BF] lg:flex">
-        Hero background video · slow close-ups of sapphires under a loupe (muted, looping)
-      </div>
-      <div className="absolute inset-0 bg-[#1B2C44] lg:bg-transparent" />
-      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(15,26,43,0.92)_0%,rgba(15,26,43,0.55)_60%,rgba(15,26,43,0.2)_100%)]" />
-      <div className={`${wrap} relative flex flex-col gap-[22px] pt-16 pb-24 sm:pt-20 sm:pb-28`}>
-        <div className="text-[13px] font-semibold tracking-[0.16em] text-[#7CC0FF]">MALABE · SRI LANKA</div>
-        <h1 className="m-0 max-w-[920px] font-display text-[38px] leading-[1.08] font-semibold sm:text-[52px] lg:text-[64px]">
-          Where the world&apos;s finest gems meet <em className="font-medium text-[#9CD0FF]">expert training</em>
-        </h1>
-        <p className="m-0 max-w-[560px] text-base leading-[1.7] text-[#C9D4E3] sm:text-lg">
-          Hands-on gemmology courses taught by industry professionals — from your first loupe to trading with confidence.
-        </p>
-        <div className="flex flex-wrap gap-3">
-          <a href="#courses" className={`${btn} bg-white text-site-navy hover:text-site-navy`}>
-            Explore courses
-          </a>
-          <a href="#watch" className={`${btn} border border-white/50 pr-6 pl-3 text-white hover:text-white`}>
-            <span className="flex size-7 items-center justify-center rounded-full bg-white">
-              <svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M7 4v16l13-8z" fill="#172E4A" />
-              </svg>
-            </span>
-            Watch the academy
-          </a>
+    <section aria-labelledby="hero-title" className="bg-site-ink text-white">
+      <div className={`${wrap} grid items-end gap-10 pt-14 pb-16 lg:grid-cols-12 lg:gap-12 lg:pt-20 lg:pb-20`}>
+        <div className="flex flex-col gap-6 lg:col-span-7">
+          <h1 id="hero-title" className="site-rise m-0 max-w-[640px] font-display text-[34px] leading-[1.1] font-semibold sm:text-[48px] lg:text-[52px] xl:text-[60px]">
+            Gemmology courses in a working gem lab
+          </h1>
+          <p className="site-rise site-rise-2 m-0 max-w-[540px] text-base leading-[1.7] text-[#C9D4E3] sm:text-lg">
+            Taught by industry professionals in Malabe, Sri Lanka — from your first loupe to trading with confidence.
+          </p>
+          <div className="site-rise site-rise-3 flex flex-wrap gap-3">
+            <a href="#courses" className={`${btn} bg-white text-site-navy hover:bg-[#E6EEF8] hover:text-site-navy`}>
+              Explore courses
+            </a>
+            <a href="#facilities" className={`${btn} border border-white/50 pr-6 pl-3 text-white hover:border-white hover:text-white`}>
+              <span className="flex size-7 items-center justify-center rounded-full bg-white">
+                <PlayIcon />
+              </span>
+              Watch the academy
+            </a>
+          </div>
+          <dl className="site-rise site-rise-4 m-0 mt-4 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4">
+            {stats.map(([n, l]) => (
+              <div key={l} className="flex flex-col-reverse gap-0.5">
+                <dt className="text-sm text-[#B9C6D8]">{l}</dt>
+                <dd className="m-0 font-display text-[30px] leading-none font-semibold sm:text-[34px]">{n}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        {/* Placeholder for the muted, looping hero video. */}
+        <div
+          role="img"
+          aria-label="Hero video placeholder: slow close-ups of sapphires under a loupe"
+          className={`${photoDark} site-rise site-rise-2 aspect-video rounded-[14px] p-6 lg:col-span-5 lg:aspect-[4/5]`}
+        >
+          Hero video · sapphires under a loupe (muted, looping)
         </div>
       </div>
     </section>
   );
 }
 
-function VideoTile({
-  label,
-  sub,
-  aria,
-  big,
-  className = "",
-}: {
-  label: string;
-  sub?: string;
-  aria: string;
-  big?: boolean;
-  className?: string;
-}) {
-  const size = big ? "size-[84px]" : "size-14";
+/* Who teaches, and what a student walks away with. */
+function About() {
   return (
-    <div className={`relative flex aspect-video items-center justify-center rounded-[10px] bg-[#1B2C44] ${className}`}>
-      <button type="button" aria-label={aria} className={`${size} flex cursor-pointer items-center justify-center rounded-full border-none bg-white`}>
-        <svg width={big ? 30 : 20} height={big ? 30 : 20} viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M7 4v16l13-8z" fill="#172E4A" />
-        </svg>
-      </button>
-      <div className={`absolute ${big ? "bottom-[18px] left-[22px]" : "bottom-3 left-4 text-sm"} font-semibold`}>
-        {label}
-        {sub && <div className="text-[13px] font-normal text-[#8FA3BF]">{sub}</div>}
+    <section id="about" aria-labelledby="about-title" className={band}>
+      <div className={`${wrap} grid gap-10 lg:grid-cols-12 lg:gap-14`}>
+        <figure className="m-0 hidden flex-col gap-3 lg:col-span-5 lg:flex">
+          <div className={`${photo} aspect-[4/5] rounded-[14px]`}>Founder photo · speaking at the academy</div>
+          <figcaption className={`text-sm ${muted}`}>20+ years in the gem trade</figcaption>
+        </figure>
+        <div className="site-reveal flex flex-col gap-5 lg:col-span-7 lg:pt-4">
+          <h2 id="about-title" className={`${h2} mb-5`}>
+            Taught by someone who trades gems for a living
+          </h2>
+          <div className="flex items-center gap-4">
+            <span className={`${photo} size-20 shrink-0 rounded-full text-[11px] lg:hidden`}>Founder photo</span>
+            <div>
+              <div className="text-lg font-semibold">Mr. Umesh Wariyapperuma</div>
+              <div className={`mt-0.5 text-sm ${muted}`}>
+                FGG · FEEG · FGA · MBA<span className="lg:hidden"> · 20+ years in the gem trade</span>
+              </div>
+            </div>
+          </div>
+          <p className={body}>
+            Qualified in Sri Lanka, Germany and across Europe, he has tested, traded and taught gemstones for two decades.
+          </p>
+          <h3 className={`${h3} mt-4`}>What you walk away with</h3>
+          <ul data-list className="m-0 grid list-none gap-x-8 gap-y-5 p-0 sm:grid-cols-2">
+            {outcomes.map((o) => (
+              <li key={o.title} className="flex gap-3.5">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0066CC" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="mt-0.5 shrink-0">
+                  {o.icon}
+                </svg>
+                <div>
+                  <div className="font-semibold">{o.title}</div>
+                  <p className={`m-0 mt-1 text-[15px] leading-[1.6] ${muted}`}>{o.body}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
 
-function Contact() {
-  const field = "h-[46px] w-full rounded-[7px] border border-[#D3DCE8] bg-white px-3 text-sm font-normal";
-  const label = "flex flex-col gap-1.5 text-[13px] font-semibold";
-  const card = "rounded-[10px] bg-white p-[18px]";
-  const cardLabel = "text-xs font-semibold tracking-[0.08em] text-site-accent-dark";
+/* The catalogue as an index: one row per course, details on demand. */
+function Courses() {
   return (
-    <section id="contact" className={`${band} bg-[#F4F7FB]`}>
-      <div className={`${wrap} flex flex-col gap-[34px]`}>
-        <div className="flex flex-col gap-2.5">
-          <div className={eyebrow}>CONTACT</div>
-          <h2 className={h2}>Visit, call or message us</h2>
+    <section id="courses" aria-labelledby="courses-title" className={`${band} bg-[#F4F7FB]`}>
+      <div className={`${wrap} flex flex-col gap-10`}>
+        <div className="site-reveal flex flex-col gap-3 md:flex-row md:items-end md:justify-between md:gap-10">
+          <h2 id="courses-title" className={h2}>
+            Choose your course
+          </h2>
+          <p className={`m-0 max-w-[460px] text-base leading-[1.65] ${muted}`}>
+            One student ID for every course. Enroll and pay in the CAGS Hub.
+          </p>
         </div>
-        <div className="flex flex-wrap items-stretch gap-6">
-          <div className="flex flex-[1_1_min(100%,420px)] flex-col gap-4">
-            <div className={`${cols(190)} gap-3.5`}>
-              <div className={card}>
-                <div className={cardLabel}>ADDRESS</div>
-                <div className="mt-1.5 text-[15px] leading-relaxed">
-                  No 867/9, Kaduwela Road,
-                  <br />
-                  Malabe, Sri Lanka
+        <ul data-list className="m-0 flex list-none flex-col gap-2.5 p-0">
+          {courses.map((c) => (
+            <li key={c.slug}>
+              <details className="group rounded-[14px] bg-white transition-shadow duration-200 open:shadow-[0_12px_32px_rgba(15,26,43,0.08)] hover:shadow-[0_8px_24px_rgba(15,26,43,0.06)]">
+                <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] items-center gap-x-4 gap-y-1 px-5 py-4 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,1fr)_auto] md:px-7 md:py-5 [&::-webkit-details-marker]:hidden">
+                  <span className="flex flex-col gap-1">
+                    <h3 className={h3}>{c.name}</h3>
+                    {c.popular && <span className="text-[13px] font-semibold text-site-accent-dark">Most popular</span>}
+                  </span>
+                  <span className={`order-3 col-span-2 text-sm md:order-none md:col-span-1 ${muted}`}>
+                    {c.length} · {c.mode}
+                  </span>
+                  <span className={`order-4 col-span-2 text-sm md:order-none md:col-span-1 ${muted}`}>
+                    Next intake <b className="font-semibold text-site-ink">{c.nextIntake}</b>
+                  </span>
+                  <span className="flex size-11 items-center justify-center rounded-full bg-[#EEF3F9] text-site-accent-dark transition-colors group-hover:bg-[#E2EBF6]">
+                    <span className="sr-only">Course details</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true" className="transition-transform duration-200 group-open:rotate-45">
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                  </span>
+                </summary>
+                <div className="grid gap-5 px-5 pb-6 md:grid-cols-[minmax(0,1.6fr)_minmax(0,2fr)] md:px-7">
+                  <p className="m-0 text-[15px] leading-[1.7] text-[#3A4A5E]">{c.summary}</p>
+                  <div className="flex flex-col gap-4 md:items-start">
+                    <div className="text-[15px] leading-[1.7]">
+                      {c.hours}
+                      {c.hasPracticalTopics && <> · 12 practical sessions booked online</>}
+                      <br />
+                      <b>Fee:</b> LKR [Fee] · installments available
+                    </div>
+                    <Link href="/login" className={`${btn} h-12 bg-site-navy text-[15px] text-white hover:bg-[#0F1A2B] hover:text-white`}>
+                      Enroll via CAGS Hub
+                    </Link>
+                  </div>
                 </div>
+              </details>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+/* The academy on film and the rooms students work in. */
+function Lab() {
+  return (
+    <section id="facilities" aria-labelledby="lab-title" className={`${band} bg-site-ink text-white`}>
+      <div className={`${wrap} flex flex-col gap-10`}>
+        <div className="site-reveal flex flex-wrap items-end justify-between gap-x-4 gap-y-5">
+          <h2 id="lab-title" className={`${h2} text-white`}>
+            A working gem lab, not a classroom
+          </h2>
+          <a href="#" className="inline-flex min-h-11 items-center font-semibold text-white hover:text-[#9CD0FF]">
+            More on YouTube
+          </a>
+        </div>
+        <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
+          <div className="flex flex-col gap-4 lg:col-span-7">
+            <div className={`${photoDark} relative aspect-video rounded-[14px]`}>
+              <button
+                type="button"
+                aria-label="Play academy tour video"
+                className="flex size-[76px] cursor-pointer items-center justify-center rounded-full border-none bg-white transition-transform duration-200 hover:scale-105"
+              >
+                <PlayIcon size={28} />
+              </button>
+              <div className="absolute bottom-4 left-5 text-left">
+                <div className="font-semibold text-white">A day at CAGS · academy tour</div>
+                <div className="text-[13px]">[video length]</div>
               </div>
-              <div className={card}>
-                <div className={cardLabel}>PHONE &amp; WHATSAPP</div>
-                <a href={WHATSAPP} className="mt-1.5 block text-[15px] text-site-ink hover:text-site-ink">
+            </div>
+            <div className="flex flex-wrap gap-3">
+              {[
+                ["Lapidary in action", "Play lapidary video"],
+                ["Student story", "Play student story video"],
+              ].map(([label, aria]) => (
+                <button
+                  key={label}
+                  type="button"
+                  aria-label={aria}
+                  className="flex h-[52px] cursor-pointer items-center gap-2.5 rounded-full border border-white/50 bg-transparent pr-6 pl-3 font-semibold text-white transition-colors hover:border-white"
+                >
+                  <span className="flex size-7 items-center justify-center rounded-full bg-white">
+                    <PlayIcon />
+                  </span>
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+          <ul className="m-0 flex list-none flex-col gap-6 p-0 lg:col-span-5">
+            {facilities.map(([img, title, text]) => (
+              <li key={title} className="flex items-center gap-5">
+                <span className={`${photoDark} aspect-[4/3] w-28 shrink-0 rounded-[10px] px-2 text-[11px] sm:w-36`}>{img}</span>
+                <div>
+                  <h3 className={`${h3} text-white`}>{title}</h3>
+                  <p className="m-0 mt-1 text-[15px] leading-[1.6] text-[#B9C6D8]">{text}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* Graduates in their own words: a swipe row on phones, three columns above. */
+function Graduates() {
+  return (
+    <section aria-labelledby="graduates-title" className={band}>
+      <div className={`${wrap} flex flex-col gap-10`}>
+        <h2 id="graduates-title" className={`${h2} site-reveal`}>
+          Heard from our graduates
+        </h2>
+        <div
+          role="region"
+          aria-label="Graduate quotes"
+          tabIndex={0}
+          className="-mx-5 flex gap-4 overflow-x-auto px-5 pb-2 sm:-mx-8 sm:px-8 md:mx-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:px-0 md:pb-0"
+        >
+          {[1, 2, 3].map((n) => (
+            <figure key={n} className="m-0 flex w-[82%] shrink-0 flex-col gap-5 rounded-[14px] bg-[#F4F7FB] p-6 md:w-auto">
+              <blockquote className="m-0 font-display text-lg leading-[1.6] text-site-navy">
+                &ldquo;[Testimonial in the student&apos;s own words]&rdquo;
+              </blockquote>
+              <figcaption className="mt-auto flex items-center gap-3">
+                <span className={`${photo} size-11 rounded-full bg-white text-[10px]`}>Photo</span>
+                <span className="text-sm">
+                  <b>[Student name]</b>
+                  <br />
+                  <span className={muted}>[Role · course]</span>
+                </span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function BlogAndFaqs() {
+  return (
+    <section aria-label="Blog and questions" className={`${band} bg-[#F4F7FB]`}>
+      <div className={`${wrap} grid gap-14 lg:grid-cols-2 lg:gap-16`}>
+        <div className="flex flex-col gap-10">
+          <h2 className={`${h2} site-reveal`}>From the blog</h2>
+          <ul className="m-0 flex list-none flex-col gap-5 p-0">
+            {posts.map((p) => (
+              <li key={p}>
+                <a href="#" className="group flex items-center gap-4 text-site-ink hover:text-site-ink">
+                  <span className={`${photo} hidden aspect-[4/3] w-28 shrink-0 rounded-[10px] bg-white text-xs sm:flex`}>Post image</span>
+                  <span className="flex flex-col gap-1">
+                    <span className={`text-[13px] ${muted}`}>[Date]</span>
+                    <span className="font-display text-lg leading-snug font-semibold text-site-navy transition-colors group-hover:text-site-accent-dark">
+                      {p}
+                    </span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="flex flex-col gap-6">
+          <h2 id="faqs" className={`${h2} site-reveal`}>
+            Good to know
+          </h2>
+          <div className="flex flex-col gap-2.5">
+            {faqs.map(([q, a]) => (
+              <details key={q} className="group rounded-[14px] bg-white">
+                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-3 font-semibold [&::-webkit-details-marker]:hidden">
+                  {q}
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0066CC" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true" className="shrink-0 transition-transform duration-200 group-open:rotate-45">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </summary>
+                <p className={`m-0 px-5 pb-5 text-[15px] leading-[1.7] ${muted}`}>{a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* The close: one action, how to reach the office, and a message form. */
+function Contact() {
+  const field = "h-12 w-full rounded-[10px] border border-[#8A9BB0] bg-white px-3.5 text-[15px] font-normal text-site-ink";
+  const label = "flex flex-col gap-1.5 text-sm font-semibold text-site-ink";
+  const factLabel = "text-sm text-[#9FB1C9]";
+  return (
+    <section id="contact" aria-labelledby="contact-title" className={`${band} bg-site-navy text-white`}>
+      <div className={`${wrap} grid gap-12 lg:grid-cols-12 lg:gap-14`}>
+        <div className="flex flex-col gap-6 lg:col-span-6">
+          <h2 id="contact-title" className={`${h2} site-reveal mb-4 text-white`}>
+            Ready to begin?
+          </h2>
+          <p className="m-0 max-w-[480px] text-base leading-[1.7] text-[#C9D4E3]">
+            Register once and get your student ID by email. Then enroll and pay in the CAGS Hub.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link href="/register" className={`${btn} bg-white text-site-navy hover:bg-[#E6EEF8] hover:text-site-navy`}>
+              Register now
+            </Link>
+            <a href={WHATSAPP} className={`${btn} border border-white/50 text-white hover:border-white hover:text-white`}>
+              Chat on WhatsApp
+            </a>
+          </div>
+          <dl className="m-0 mt-4 grid gap-x-8 gap-y-5 sm:grid-cols-2">
+            <div>
+              <dt className={factLabel}>Address</dt>
+              <dd className="m-0 mt-1 text-[15px] leading-relaxed">No 867/9, Kaduwela Road, Malabe, Sri Lanka</dd>
+            </div>
+            <div>
+              <dt className={factLabel}>Phone and WhatsApp</dt>
+              <dd className="m-0 text-[15px]">
+                <a href={WHATSAPP} className="inline-flex min-h-11 items-center text-white hover:text-[#9CD0FF]">
                   +94 77 757 2970
                 </a>
-              </div>
-              <div className={card}>
-                <div className={cardLabel}>EMAIL</div>
-                <div className="mt-1.5 text-[15px]">[Email address]</div>
-              </div>
-              <div className={card}>
-                <div className={cardLabel}>OPEN</div>
-                <div className="mt-1.5 text-[15px]">[Opening hours]</div>
-              </div>
+              </dd>
             </div>
-            <div className={`${photo} min-h-60 flex-1 rounded-[10px]`}>Google Map · Malabe campus</div>
-          </div>
-          {/* Sample only: the email provider is not chosen yet, so this form sends nothing. */}
-          <form className="flex flex-[1_1_min(100%,380px)] flex-col gap-3.5 rounded-[10px] bg-white p-5 sm:p-7">
-            <h3 className={h3}>Send us a message</h3>
-            <label className={label}>
-              Name
-              <input type="text" name="name" autoComplete="name" className={field} />
-            </label>
-            <div className="grid gap-3 sm:grid-cols-2">
-              <label className={label}>
-                Phone
-                <input type="tel" name="phone" autoComplete="tel" className={field} />
-              </label>
-              <label className={label}>
-                Email
-                <input type="email" name="email" autoComplete="email" className={field} />
-              </label>
+            <div>
+              <dt className={factLabel}>Email</dt>
+              <dd className="m-0 mt-1 text-[15px]">[Email address]</dd>
             </div>
-            <label className={label}>
-              Course
-              <select name="course" className={`${field} px-2.5`}>
-                <option>General question</option>
-                {courses.slice(0, 4).map((c) => (
-                  <option key={c.slug}>{c.name}</option>
-                ))}
-              </select>
-            </label>
-            <label className={label}>
-              Message
-              <textarea name="message" rows={4} className="w-full resize-y rounded-[7px] border border-[#D3DCE8] px-3 py-2.5 text-sm font-normal" />
-            </label>
-            <button type="button" className={`${btn} cursor-pointer border-none bg-site-navy text-[15px] text-white`}>
-              Send message
-            </button>
-          </form>
+            <div>
+              <dt className={factLabel}>Open</dt>
+              <dd className="m-0 mt-1 text-[15px]">[Opening hours]</dd>
+            </div>
+          </dl>
+          <div className={`${photoDark} aspect-[16/7] rounded-[14px]`}>Google Map · Malabe campus</div>
         </div>
+        {/* Sample only: the email provider is not chosen yet, so this form sends nothing. */}
+        <form className="flex flex-col gap-4 self-start rounded-[14px] bg-white p-6 text-site-ink sm:p-8 lg:col-span-6">
+          <h3 className={h3}>Send us a message</h3>
+          <label className={label}>
+            Name
+            <input type="text" name="name" autoComplete="name" className={field} />
+          </label>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <label className={label}>
+              Phone
+              <input type="tel" name="phone" autoComplete="tel" className={field} />
+            </label>
+            <label className={label}>
+              Email
+              <input type="email" name="email" autoComplete="email" className={field} />
+            </label>
+          </div>
+          <label className={label}>
+            Course
+            <select name="course" className={`${field} px-3`}>
+              <option>General question</option>
+              {courses.map((c) => (
+                <option key={c.slug}>{c.name}</option>
+              ))}
+            </select>
+          </label>
+          <label className={label}>
+            Message
+            <textarea name="message" rows={4} className="w-full resize-y rounded-[10px] border border-[#8A9BB0] px-3.5 py-3 text-[15px] font-normal" />
+          </label>
+          <button type="button" className={`${btn} cursor-pointer border-none bg-site-navy text-[15px] text-white hover:bg-[#0F1A2B]`}>
+            Send message
+          </button>
+        </form>
       </div>
     </section>
   );
 }
 
 function Footer() {
-  const link = "text-[#B9C6D8] hover:text-white";
+  const link = "inline-flex min-h-11 items-center text-[#B9C6D8] transition-colors hover:text-white";
   return (
-    <footer className="bg-site-ink pt-16 pb-7 text-[#B9C6D8]">
-      <div className={`${wrap} ${cols(200)} gap-8 text-sm leading-loose`}>
+    <footer className="bg-site-ink pt-14 pb-7 text-sm text-[#B9C6D8]">
+      <div className={`${wrap} grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]`}>
         <div>
-          <div className="font-display text-2xl font-bold text-white">CAGS</div>
-          <div className="mt-1.5 leading-[1.7]">
-            Sri Lanka&apos;s practical gemmology academy — identification, testing and professional gem trading.
+          <div className="flex items-center gap-2.5 font-display text-2xl font-bold text-white">
+            <GemMark stroke="#FFFFFF" />
+            CAGS
           </div>
+          <p className="m-0 mt-3 max-w-[300px] leading-[1.7]">
+            Sri Lanka&apos;s practical gemmology academy — identification, testing and professional gem trading.
+          </p>
         </div>
-        <div className="flex flex-col">
-          <div className="mb-1.5 font-semibold text-white">Explore</div>
+        <nav aria-label="Explore" className="flex flex-col">
+          <div className="mb-2 font-semibold text-white">Explore</div>
           <a href="#about" className={link}>About</a>
           <a href="#courses" className={link}>Courses</a>
           <a href="#facilities" className={link}>Facilities</a>
           <a href="#contact" className={link}>Contact</a>
-        </div>
-        <div className="flex flex-col">
-          <div className="mb-1.5 font-semibold text-white">Students &amp; staff</div>
+        </nav>
+        <nav aria-label="Students and staff" className="flex flex-col">
+          <div className="mb-2 font-semibold text-white">Students &amp; staff</div>
           <Link href="/register" className={link}>Register</Link>
           <Link href="/login" className={link}>CAGS Hub login</Link>
           <Link href="/staff/login" className={link}>Staff login</Link>
           <a href="#faqs" className={link}>FAQs</a>
-        </div>
-        <div>
-          <div className="mb-1.5 font-semibold text-white">Visit us</div>
-          <div className="leading-[1.7]">
-            No 867/9, Kaduwela Road,
-            <br />
-            Malabe, Sri Lanka
-          </div>
+        </nav>
+        <div className="flex flex-col">
+          <div className="mb-2 font-semibold text-white">Visit us</div>
+          <div className="leading-[1.7]">No 867/9, Kaduwela Road, Malabe, Sri Lanka</div>
           <a href={WHATSAPP} className={link}>
             WhatsApp +94 77 757 2970
           </a>
-          <div className="mt-2 flex gap-3">
+          <div className="mt-1 flex flex-wrap gap-x-4">
             {["LinkedIn", "Instagram", "Facebook", "YouTube"].map((s) => (
-              <a key={s} href="#" className="text-[13px] text-white underline! hover:text-white">
+              <a key={s} href="#" className={`${link} text-white underline!`}>
                 {s}
               </a>
             ))}
           </div>
         </div>
       </div>
-      <div className={`${wrap} mt-9`}>
+      <div className={`${wrap} mt-10`}>
         <div className="flex flex-wrap justify-between gap-3 border-t border-[#243650] pt-5 text-[13px]">
           <span>© 2026 Ceylon Academy of Gemmological Science</span>
-          <span>
-            <a href="#" className={link}>Privacy policy</a> · <a href="#" className={link}>Terms</a> ·{" "}
+          <span className="flex flex-wrap gap-x-4">
+            <a href="#" className={link}>Privacy policy</a>
+            <a href="#" className={link}>Terms</a>
             <a href="#" className={link}>Refund policy</a>
           </span>
         </div>

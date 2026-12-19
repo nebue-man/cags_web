@@ -93,3 +93,44 @@
     @apply border-b-0;
   }
 }
+
+/*
+ * Public site motion. The hero's parts rise in on load; section content eases
+ * in as it scrolls into view (CSS scroll timelines, so browsers without them
+ * simply show it). Nothing moves under reduced motion, and everything ends visible.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .site-rise {
+    animation: site-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  .site-rise-2 {
+    animation-delay: 0.12s;
+  }
+  .site-rise-3 {
+    animation-delay: 0.24s;
+  }
+  .site-rise-4 {
+    animation-delay: 0.36s;
+  }
+  @supports (animation-timeline: view()) {
+    .site-reveal {
+      animation: site-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes site-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+@keyframes site-reveal {
+  from {
+    opacity: 0.2;
+    transform: translateY(32px);
+  }
+}
