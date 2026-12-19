@@ -15,7 +15,7 @@ export default function HubLoginPage() {
       blurb="Profile, courses, class times, study materials, online class links, attendance and payments."
     >
       <div>
-        <h2 className="m-0 font-serif text-[46px] font-normal leading-tight">Log in to CAGS Hub</h2>
+        <h2 className="m-0 font-serif text-[34px] font-normal leading-tight md:text-[46px]">Log in to CAGS Hub</h2>
         <p className="mt-2 mb-0 text-[15px] text-muted">Use the student ID and password we emailed you.</p>
       </div>
       <Suspense>

@@ -16,8 +16,8 @@ const optional = <span className="font-medium text-muted">(optional)</span>;
  * the Student ID and password.
  */
 export function RegistrationForm() {
-  const [sent, setSent] = useState(false);
-  const [profession, setProfession] = useState<Profession>("Private sector employee");
+  const [sent, setSent] = useState<{ name: string; email: string } | null>(null);
+  const [profession, setProfession] = useState<Profession | "">("");
 
   if (sent) {
     return (
@@ -30,8 +30,8 @@ export function RegistrationForm() {
         </div>
         <h2 className="m-0 font-serif text-5xl font-normal">Registration received</h2>
         <p className="m-0 max-w-[520px] text-base leading-relaxed text-ink-2">
-          Thank you, Kavindi. Our office will review your details and email your <b>student ID and password</b> to
-          kavindi@example.com within [X working days].
+          Thank you, {sent.name.split(" ")[0]}. Our office will review your details and email your{" "}
+          <b>student ID and password</b> to {sent.email} within [X working days].
         </p>
         <div className="rounded-2xl bg-card px-5 py-4 text-sm text-muted">
           Reference no. <b className="text-navy">REG-2026-0418</b> · Questions? WhatsApp +94 77 757 2970
@@ -48,7 +48,8 @@ export function RegistrationForm() {
       className="flex flex-col gap-6"
       onSubmit={(e) => {
         e.preventDefault();
-        setSent(true);
+        const form = new FormData(e.currentTarget);
+        setSent({ name: String(form.get("name") ?? "").trim(), email: String(form.get("email") ?? "").trim() });
       }}
     >
       <div className="flex flex-col gap-1.5">
@@ -59,16 +60,16 @@ export function RegistrationForm() {
       <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-[18px]">
         <label className={label}>
           Full name (as on NIC)
-          <input type="text" name="name" required defaultValue="Kavindi Fernando" autoComplete="name" className={input} />
+          <input type="text" name="name" required placeholder="e.g. Kavindi Fernando" autoComplete="name" className={input} />
         </label>
         <label className={label}>
           NIC number
-          <input type="text" name="nic" required defaultValue="200012345678" className={input} />
+          <input type="text" name="nic" required placeholder="e.g. 200012345678 or 851234567V" autoComplete="off" spellCheck={false} className={input} />
           <span className={hint}>One registration per NIC. Old or new format.</span>
         </label>
         <label className={label}>
           Gender
-          <select name="gender" required defaultValue="Female" className={input}>
+          <select name="gender" required defaultValue="" className={input}>
             <option value="" disabled>
               Select gender
             </option>
@@ -102,7 +103,7 @@ export function RegistrationForm() {
         )}
         <label className={label}>
           Mobile number
-          <input type="tel" name="mobile" required defaultValue="077 123 4567" autoComplete="tel" className={input} />
+          <input type="tel" name="mobile" required placeholder="e.g. 077 123 4567" autoComplete="tel" className={input} />
         </label>
         <label className={label}>
           <span>WhatsApp {optional}</span>
@@ -110,12 +111,13 @@ export function RegistrationForm() {
         </label>
         <label className={label}>
           Email address
-          <input type="email" name="email" required defaultValue="kavindi@example.com" autoComplete="email" className={input} />
+          <input type="email" name="email" required placeholder="you@example.com" autoComplete="email" className={input} />
           <span className={hint}>Your student ID and password are sent here.</span>
         </label>
         <label className={label}>
           <span>Course you&apos;re interested in {optional}</span>
-          <select name="course" className={input}>
+          <select name="course" defaultValue="" className={input}>
+            <option value="">Select a course</option>
             <option>Trading Gemmology</option>
             <option>Geuda Heat Treatment</option>
             <option>CAD Jewellery Designing</option>
@@ -130,7 +132,7 @@ export function RegistrationForm() {
       </div>
 
       <label className="flex items-start gap-2.5 text-sm text-ink-2">
-        <input type="checkbox" required defaultChecked className="mt-px size-[18px] accent-primary" />
+        <input type="checkbox" name="terms" required className="mt-px size-[18px] accent-primary" />
         <span>
           I agree to the <a href="#">Terms of service</a> and <a href="#">Privacy policy</a>.
         </span>

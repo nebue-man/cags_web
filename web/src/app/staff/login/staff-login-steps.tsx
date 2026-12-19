@@ -42,7 +42,7 @@ export function StaffLoginSteps() {
       {!step2 ? (
         <>
           <div>
-            <h2 className="m-0 font-serif text-[44px] font-normal leading-tight">Staff &amp; admin log in</h2>
+            <h2 className="m-0 font-serif text-[34px] font-normal leading-tight md:text-[44px]">Staff &amp; admin log in</h2>
             <p className="mt-2 mb-0 text-[15px] text-muted">
               Students log in through{" "}
               <Link href="/login" className="font-bold">
@@ -76,7 +76,7 @@ export function StaffLoginSteps() {
       ) : (
         <>
           <div>
-            <h2 className="m-0 font-serif text-[44px] font-normal leading-tight">2-step verification</h2>
+            <h2 className="m-0 font-serif text-[34px] font-normal leading-tight md:text-[44px]">2-step verification</h2>
             <p className="mt-2 mb-0 text-[15px] text-muted">Enter the 6-digit code from your authenticator app or SMS.</p>
           </div>
           <label className={authLabel}>

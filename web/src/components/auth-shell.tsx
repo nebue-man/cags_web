@@ -16,8 +16,8 @@ export function AuthShell({
   children: ReactNode;
 }) {
   return (
-    <div className="flex min-h-dvh flex-wrap bg-page text-navy">
-      <aside className="flex flex-[1_1_420px] flex-col gap-6 bg-navy p-10 text-white">
+    <div className="flex min-h-dvh flex-col bg-page text-navy md:flex-row">
+      <aside className="flex flex-col gap-4 bg-navy px-6 py-6 text-white md:w-[46%] md:gap-6 md:p-8 lg:w-[44%] lg:p-10">
         <Link href="/" className="flex items-center gap-2.5 text-white no-underline hover:text-white">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#EED28D" strokeWidth="1.6" strokeLinejoin="round" aria-hidden="true">
             <path d="M6 3h12l4 6-10 12L2 9z" />
@@ -26,19 +26,19 @@ export function AuthShell({
           <span className="text-lg font-bold tracking-[0.04em]">CAGS</span>
           <span className="ml-1 text-[13px] text-gold">{badge}</span>
         </Link>
-        <div className="mt-auto flex flex-col gap-4">
-          <h1 className="m-0 font-serif text-[60px] font-normal leading-none">
+        <div className="flex flex-col gap-3 md:mt-auto md:gap-4">
+          <h1 className="m-0 font-serif text-[38px] font-normal leading-none md:text-[42px] lg:text-[60px]">
             {headline}
             <br />
             <em className="text-gold">{accent}</em>
           </h1>
-          <p className="m-0 max-w-[420px] text-base leading-relaxed text-mist">{blurb}</p>
+          <p className="m-0 hidden max-w-[420px] text-base leading-relaxed text-mist sm:block">{blurb}</p>
         </div>
-        <div className="flex aspect-video w-full items-center justify-center rounded-card bg-navy-2 text-sm text-[#9A9CC4]">
+        <div className="hidden aspect-video w-full items-center justify-center rounded-card bg-navy-2 text-sm text-[#9A9CC4] md:flex">
           Lab or gemstone photo
         </div>
       </aside>
-      <main className="flex flex-[1_1_480px] items-center justify-center px-12 py-14">
+      <main className="flex flex-1 justify-center px-6 py-8 md:items-center md:px-8 md:py-14 lg:px-12">
         <div className="flex w-full max-w-[420px] flex-col gap-[22px]">
           <Link href="/" className="text-sm text-muted no-underline">
             ← Back to website
