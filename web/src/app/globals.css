@@ -134,3 +134,13 @@
     transform: translateY(32px);
   }
 }
+
+/* The public site's header stays at the top: in-page links land below it, not under it. */
+html:has([data-site-header]) {
+  scroll-padding-top: 88px;
+}
+@media (min-width: 640px) {
+  html:has([data-site-header]) {
+    scroll-padding-top: 100px;
+  }
+}

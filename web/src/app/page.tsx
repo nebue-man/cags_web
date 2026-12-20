@@ -102,7 +102,7 @@ function PlayIcon({ size = 12 }: { size?: number }) {
 
 function Header() {
   return (
-    <header className="relative z-[2] border-b border-[#E6EAF0] bg-white">
+    <header data-site-header className="sticky top-0 z-40 border-b border-[#E6EAF0] bg-white">
       <div className={`${wrap} flex h-[72px] items-center gap-2 sm:h-[84px] sm:gap-3`}>
         <a href="#top" className="mr-auto flex items-center gap-3 text-site-navy hover:text-site-navy">
           <span className="flex size-11 items-center justify-center rounded-lg bg-site-navy">
